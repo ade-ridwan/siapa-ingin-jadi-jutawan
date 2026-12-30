@@ -1,0 +1,136 @@
+[gd_scene format=3 uid="uid://bissrwhdfo11e"]
+
+[ext_resource type="Texture2D" uid="uid://bemux8isadwk5" path="res://assets/sprites/nerveous.webp" id="1_th3pw"]
+[ext_resource type="Texture2D" uid="uid://dnfmh8anoyp3x" path="res://assets/sprites/win-lose.webp" id="2_a3cww"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xndwj"]
+atlas = ExtResource("2_a3cww")
+region = Rect2(576, 0, 288, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4k6ty"]
+atlas = ExtResource("2_a3cww")
+region = Rect2(864, 0, 288, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a3cww"]
+atlas = ExtResource("1_th3pw")
+region = Rect2(0, 0, 288, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aemqo"]
+atlas = ExtResource("1_th3pw")
+region = Rect2(288, 0, 288, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1duf2"]
+atlas = ExtResource("1_th3pw")
+region = Rect2(576, 0, 288, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qa18x"]
+atlas = ExtResource("1_th3pw")
+region = Rect2(864, 0, 288, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1kadx"]
+atlas = ExtResource("1_th3pw")
+region = Rect2(1152, 0, 288, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8svrm"]
+atlas = ExtResource("2_a3cww")
+region = Rect2(1152, 0, 288, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ai0ul"]
+atlas = ExtResource("2_a3cww")
+region = Rect2(1440, 0, 288, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_stand"]
+atlas = ExtResource("1_th3pw")
+region = Rect2(1440, 0, 288, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_press0"]
+atlas = ExtResource("2_a3cww")
+region = Rect2(0, 0, 288, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_press1"]
+atlas = ExtResource("2_a3cww")
+region = Rect2(288, 0, 288, 259)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xndwj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xndwj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4k6ty")
+}],
+"loop": true,
+"name": &"correct",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a3cww")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aemqo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1duf2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qa18x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1kadx")
+}],
+"loop": true,
+"name": &"defaults",
+"speed": 1.5
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8svrm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ai0ul")
+}],
+"loop": true,
+"name": &"wrong",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aemqo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1duf2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qa18x")
+}],
+"loop": true,
+"name": &"think",
+"speed": 2.2
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_press1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_press0")
+}],
+"loop": false,
+"name": &"press",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_stand")
+}],
+"loop": true,
+"name": &"stand",
+"speed": 5.0
+}]
+
+[node name="Contestant" type="AnimatedSprite2D" unique_id=2033499181]
+sprite_frames = SubResource("SpriteFrames_xndwj")
+animation = &"defaults"
+autoplay = "defaults"
+frame_progress = 0.042865634

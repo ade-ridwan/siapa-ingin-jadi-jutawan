@@ -1,0 +1,49 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/countdown_timer.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui/timer_clock.svg" id="2_clock"]
+
+[node name="CountdownTimer" type="Control"]
+custom_minimum_size = Vector2(140, 58)
+offset_right = 140.0
+offset_bottom = 58.0
+mouse_filter = 2
+script = ExtResource("1_script")
+
+[node name="ClockIcon" type="TextureRect" parent="."]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 44.0
+offset_bottom = 44.0
+mouse_filter = 2
+texture = ExtResource("2_clock")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TimeLabel" type="Label" parent="."]
+offset_left = 50.0
+offset_top = 1.0
+offset_right = 132.0
+offset_bottom = 35.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.86, 0.4, 1)
+theme_override_colors/font_outline_color = Color(0.03, 0.05, 0.15, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 24
+text = "15"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="UnitLabel" type="Label" parent="."]
+offset_left = 50.0
+offset_top = 31.0
+offset_right = 132.0
+offset_bottom = 45.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.72, 0.9, 1, 1)
+theme_override_colors/font_outline_color = Color(0.03, 0.05, 0.15, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 8
+text = "DETIK"
+horizontal_alignment = 1
+vertical_alignment = 1

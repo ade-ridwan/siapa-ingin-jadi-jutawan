@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://coilxn38tpaon"]
+
+[ext_resource type="Texture2D" uid="uid://dklk727hf5sce" path="res://assets/sprites/ui/btn-play.webp" id="1_o11yg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o11yg"]
+atlas = ExtResource("1_o11yg")
+region = Rect2(0, 0, 1344, 473)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_myiyp"]
+atlas = ExtResource("1_o11yg")
+region = Rect2(1344, 0, 1344, 473)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o11yg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_myiyp")
+}],
+"loop": 1,
+"name": &"active",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o11yg")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_myiyp")
+}],
+"loop": 1,
+"name": &"hover",
+"speed": 5.0
+}]
+
+[node name="BtnPlay" type="AnimatedSprite2D" unique_id=2131962817]
+sprite_frames = SubResource("SpriteFrames_o11yg")
+autoplay = "default"

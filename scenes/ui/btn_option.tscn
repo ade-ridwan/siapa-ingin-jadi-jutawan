@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://bhmu0h6t4l3kw"]
+
+[ext_resource type="Texture2D" uid="uid://fjebmuns0obc" path="res://assets/sprites/ui/btn-option.webp" id="2_8xif0"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_normal"]
+content_margin_left = 24.0
+content_margin_top = 3.0
+content_margin_right = 24.0
+content_margin_bottom = 3.0
+texture = ExtResource("2_8xif0")
+region_rect = Rect2(51, 15, 1241, 447)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hover"]
+content_margin_left = 24.0
+content_margin_top = 3.0
+content_margin_right = 24.0
+content_margin_bottom = 3.0
+texture = ExtResource("2_8xif0")
+region_rect = Rect2(1395, 15, 1242, 447)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pressed"]
+content_margin_left = 24.0
+content_margin_top = 3.0
+content_margin_right = 24.0
+content_margin_bottom = 3.0
+texture = ExtResource("2_8xif0")
+region_rect = Rect2(1395, 15, 1242, 447)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_disabled"]
+content_margin_left = 24.0
+content_margin_top = 3.0
+content_margin_right = 24.0
+content_margin_bottom = 3.0
+texture = ExtResource("2_8xif0")
+region_rect = Rect2(51, 15, 1241, 447)
+modulate_color = Color(0.55, 0.6, 0.72, 0.9)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_focus"]
+
+[node name="BtnOption" type="Button" unique_id=547698612]
+offset_right = 8.0
+offset_bottom = 8.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.93, 0.97, 1, 1)
+theme_override_colors/font_focus_color = Color(0.93, 0.97, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0.95, 0.75, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0.95, 0.75, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.95, 0.75, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.04, 0.12, 1)
+theme_override_colors/font_disabled_color = Color(0.8, 0.85, 0.95, 0.7)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 12
+theme_override_styles/focus = SubResource("StyleBoxEmpty_focus")
+theme_override_styles/hover = SubResource("StyleBoxTexture_hover")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_pressed")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_disabled")
+theme_override_styles/normal = SubResource("StyleBoxTexture_normal")
+text = "Answer Option"
+clip_text = true
+text_overrun_behavior = 3
+autowrap_mode = 2
+autowrap_trim_flags = 192

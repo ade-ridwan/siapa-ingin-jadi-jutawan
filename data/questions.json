@@ -1,0 +1,510 @@
+{
+	"mudah": [
+		{
+			"question": "Bahasa pemrograman yang digunakan secara bawaan di Godot Engine adalah?",
+			"options": [
+				"GDScript",
+				"Ruby",
+				"PHP",
+				"Swift"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Planet manakah yang dijuluki sebagai Planet Merah?",
+			"options": [
+				"Venus",
+				"Mars",
+				"Jupiter",
+				"Saturnus"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Siapakah penemu bola lampu pijar komersial?",
+			"options": [
+				"Nikola Tesla",
+				"Albert Einstein",
+				"Thomas Edison",
+				"Isaac Newton"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Ibu kota Provinsi Jawa Timur adalah?",
+			"options": [
+				"Surabaya",
+				"Malang",
+				"Semarang",
+				"Bandung"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Hewan berkantung yang menjadi ikon khas Australia adalah?",
+			"options": [
+				"Kanguru",
+				"Zebra",
+				"Panda",
+				"Unta"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Apa warna bendera negara Indonesia?",
+			"options": [
+				"Merah Putih",
+				"Biru Putih",
+				"Merah Kuning",
+				"Hitam Putih"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Berapa jumlah kaki seekor laba-laba?",
+			"options": [
+				"6",
+				"8",
+				"10",
+				"12"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Hari Kemerdekaan Republik Indonesia diperingati pada tanggal?",
+			"options": [
+				"17 Agustus 1945",
+				"1 Juni 1945",
+				"28 Oktober 1928",
+				"10 November 1945"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Apa ibu kota negara Indonesia?",
+			"options": [
+				"Bandung",
+				"Surabaya",
+				"Jakarta",
+				"Medan"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Alat musik tradisional angklung berasal dari daerah?",
+			"options": [
+				"Jawa Barat",
+				"Bali",
+				"Papua",
+				"Sumatra Utara"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Planet manakah yang paling dekat dengan Matahari?",
+			"options": [
+				"Merkurius",
+				"Venus",
+				"Bumi",
+				"Mars"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Apa lambang negara Indonesia?",
+			"options": [
+				"Garuda Pancasila",
+				"Tugu Monas",
+				"Bunga Melati",
+				"Candi Borobudur"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Pada suhu berapa air murni membeku pada tekanan normal?",
+			"options": [
+				"0°C",
+				"10°C",
+				"50°C",
+				"100°C"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Bilangan prima terkecil adalah?",
+			"options": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"answer": 2
+		}
+	],
+	"sedang": [
+		{
+			"question": "Sungai terpanjang di Pulau Kalimantan adalah?",
+			"options": [
+				"Kapuas",
+				"Barito",
+				"Mahakam",
+				"Musi"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Planet terbesar di Tata Surya adalah?",
+			"options": [
+				"Bumi",
+				"Saturnus",
+				"Jupiter",
+				"Neptunus"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Bahasa resmi negara Brasil adalah?",
+			"options": [
+				"Spanyol",
+				"Portugis",
+				"Prancis",
+				"Inggris"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Siapa presiden pertama Republik Indonesia?",
+			"options": [
+				"Soekarno",
+				"Mohammad Hatta",
+				"Soeharto",
+				"B.J. Habibie"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Apa nama zat kimia yang memiliki lambang Au?",
+			"options": [
+				"Perak",
+				"Tembaga",
+				"Emas",
+				"Aluminium"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Pada tahun berapa manusia pertama kali mendarat di Bulan?",
+			"options": [
+				"1965",
+				"1969",
+				"1972",
+				"1959"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Organ tubuh manusia yang berfungsi memompa darah adalah?",
+			"options": [
+				"Paru-paru",
+				"Hati",
+				"Jantung",
+				"Ginjal"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Benua terluas di dunia adalah?",
+			"options": [
+				"Afrika",
+				"Asia",
+				"Amerika Utara",
+				"Eropa"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa ibu kota negara Jepang?",
+			"options": [
+				"Osaka",
+				"Kyoto",
+				"Tokyo",
+				"Nagoya"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Siapa pencipta lukisan Mona Lisa?",
+			"options": [
+				"Vincent van Gogh",
+				"Leonardo da Vinci",
+				"Pablo Picasso",
+				"Michelangelo"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Gunung tertinggi di dunia adalah?",
+			"options": [
+				"Gunung Everest",
+				"Gunung Kilimanjaro",
+				"Gunung Semeru",
+				"Gunung Fuji"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Apa mata uang resmi negara Jepang?",
+			"options": [
+				"Won",
+				"Yuan",
+				"Yen",
+				"Baht"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Danau terluas di Indonesia adalah?",
+			"options": [
+				"Danau Toba",
+				"Danau Sentani",
+				"Danau Singkarak",
+				"Danau Ranau"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Proses tumbuhan membuat makanan dengan bantuan cahaya matahari disebut?",
+			"options": [
+				"Respirasi",
+				"Fotosintesis",
+				"Transpirasi",
+				"Fermentasi"
+			],
+			"answer": 1
+		}
+	],
+	"sulit": [
+		{
+			"question": "Ilmuwan yang merumuskan hukum gravitasi adalah?",
+			"options": [
+				"Isaac Newton",
+				"Galileo Galilei",
+				"Albert Einstein",
+				"Nicolaus Copernicus"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Organel sel yang dijuluki pembangkit tenaga sel adalah?",
+			"options": [
+				"Ribosom",
+				"Mitokondria",
+				"Lisosom",
+				"Nukleus"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Unsur kimia dengan nomor atom 1 adalah?",
+			"options": [
+				"Hidrogen",
+				"Helium",
+				"Karbon",
+				"Oksigen"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Peristiwa Sumpah Pemuda terjadi pada tahun?",
+			"options": [
+				"1908",
+				"1928",
+				"1945",
+				"1966"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Kerajaan Majapahit mencapai puncak kejayaan pada masa pemerintahan raja?",
+			"options": [
+				"Hayam Wuruk",
+				"Ken Arok",
+				"Sultan Agung",
+				"Raden Wijaya"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Apa rumus kimia dari asam sulfat?",
+			"options": [
+				"H2SO4",
+				"HNO3",
+				"HCl",
+				"CH4"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Bahasa pemrograman yang dikembangkan Dennis Ritchie di Bell Labs adalah?",
+			"options": [
+				"C",
+				"Java",
+				"Python",
+				"Fortran"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Planet mana yang memiliki jumlah bulan terbanyak di Tata Surya?",
+			"options": [
+				"Saturnus",
+				"Jupiter",
+				"Uranus",
+				"Neptunus"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Apa ibu kota negara Australia?",
+			"options": [
+				"Sydney",
+				"Melbourne",
+				"Canberra",
+				"Perth"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Apa judul lagu kebangsaan Indonesia?",
+			"options": [
+				"Indonesia Raya",
+				"Garuda Pancasila",
+				"Tanah Airku",
+				"Bhinneka Tunggal Ika"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Berapa jumlah negara anggota ASEAN saat ini?",
+			"options": [
+				"9",
+				"10",
+				"11",
+				"12"
+			],
+			"answer": 1
+		}
+	],
+	"sangat_sulit": [
+		{
+			"question": "Algoritma pengurutan berikut yang memiliki kompleksitas rata-rata O(n log n) adalah?",
+			"options": [
+				"Bubble sort",
+				"Merge sort",
+				"Selection sort",
+				"Insertion sort"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Ilmuwan yang mengemukakan teori relativitas adalah?",
+			"options": [
+				"Albert Einstein",
+				"Isaac Newton",
+				"Max Planck",
+				"Niels Bohr"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Protokol lapisan transport yang andal dan berorientasi koneksi adalah?",
+			"options": [
+				"UDP",
+				"TCP",
+				"ICMP",
+				"ARP"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Nilai konstanta Planck kira-kira adalah?",
+			"options": [
+				"6,626 x 10^-34 J.s",
+				"3,14",
+				"9,8 m/s²",
+				"1,6 x 10^-19 C"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Bilangan heksadesimal 0xFF sama dengan bilangan desimal?",
+			"options": [
+				"255",
+				"127",
+				"256",
+				"128"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Apa ibu kota negara Kazakhstan?",
+			"options": [
+				"Astana",
+				"Almaty",
+				"Bishkek",
+				"Tashkent"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Siapa ilmuwan yang menemukan unsur polonium dan radium?",
+			"options": [
+				"Marie Curie",
+				"Rosalind Franklin",
+				"Lise Meitner",
+				"Ada Lovelace"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Bahasa pemrograman yang diciptakan Guido van Rossum adalah?",
+			"options": [
+				"Python",
+				"Rust",
+				"JavaScript",
+				"C#"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Lapisan atmosfer tempat terjadinya sebagian besar fenomena cuaca adalah?",
+			"options": [
+				"Troposfer",
+				"Stratosfer",
+				"Mesosfer",
+				"Termosfer"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Gunung tertinggi di Pulau Jawa adalah?",
+			"options": [
+				"Gunung Slamet",
+				"Gunung Semeru",
+				"Gunung Merapi",
+				"Gunung Lawu"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Satuan SI untuk frekuensi adalah?",
+			"options": [
+				"Hertz",
+				"Watt",
+				"Volt",
+				"Joule"
+			],
+			"answer": 0
+		}
+	]
+}

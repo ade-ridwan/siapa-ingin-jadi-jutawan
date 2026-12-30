@@ -1,0 +1,108 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/continue_prompt.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://bhmu0h6t4l3kw" path="res://scenes/ui/btn_option.tscn" id="2_btn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_prompt"]
+bg_color = Color(0.035, 0.03, 0.19, 0.97)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.68, 0.8, 0.19, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0, 0, 0, 0.5)
+shadow_size = 10
+shadow_offset = Vector2(0, 4)
+
+[node name="ContinuePrompt" type="Control"]
+visible = false
+offset_right = 640.0
+offset_bottom = 360.0
+mouse_filter = 2
+script = ExtResource("1_script")
+
+[node name="Dim" type="ColorRect" parent="."]
+offset_right = 640.0
+offset_bottom = 360.0
+color = Color(0.01, 0.01, 0.05, 0.62)
+
+[node name="Panel" type="Panel" parent="."]
+offset_left = 130.0
+offset_top = 96.0
+offset_right = 510.0
+offset_bottom = 264.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_prompt")
+
+[node name="TitleLabel" type="Label" parent="Panel"]
+offset_left = 12.0
+offset_top = 10.0
+offset_right = 368.0
+offset_bottom = 32.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.86, 0.4, 1)
+theme_override_colors/font_outline_color = Color(0.03, 0.05, 0.15, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 13
+text = "LANJUT KE SOAL BERIKUTNYA?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MessageLabel" type="Label" parent="Panel"]
+offset_left = 12.0
+offset_top = 32.0
+offset_right = 368.0
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.92, 0.97, 1, 1)
+theme_override_colors/font_outline_color = Color(0.03, 0.05, 0.15, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 10
+text = "Hadiah Anda sekarang: Rp 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SubLabel" type="Label" parent="Panel"]
+offset_left = 12.0
+offset_top = 50.0
+offset_right = 368.0
+offset_bottom = 68.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.62, 0.88, 1, 1)
+theme_override_colors/font_outline_color = Color(0.03, 0.05, 0.15, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 8
+text = "Belum ada checkpoint aman  •  Soal berikutnya 2/10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnContinue" parent="Panel" instance=ExtResource("2_btn")]
+offset_left = 26.0
+offset_top = 78.0
+offset_right = 186.0
+offset_bottom = 124.0
+text = "LANJUT"
+
+[node name="BtnStop" parent="Panel" instance=ExtResource("2_btn")]
+offset_left = 194.0
+offset_top = 78.0
+offset_right = 354.0
+offset_bottom = 124.0
+text = "BERHENTI"
+
+[node name="HintLabel" type="Label" parent="Panel"]
+offset_left = 12.0
+offset_top = 134.0
+offset_right = 368.0
+offset_bottom = 152.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.65, 1)
+theme_override_colors/font_outline_color = Color(0.03, 0.05, 0.15, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 8
+text = "Berhenti = ambil hadiah sekarang"
+horizontal_alignment = 1
+vertical_alignment = 1
