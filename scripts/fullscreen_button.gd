@@ -57,21 +57,34 @@ func _toggle_web_fullscreen() -> void:
 	(function () {
 		var doc = document;
 		var el = doc.documentElement;
-		if (!doc.fullscreenElement && !doc.webkitFullscreenElement) {
-			var req = el.requestFullscreen || el.webkitRequestFullscreen;
-			if (req) {
-				var p = req.call(el);
-				if (p && p.catch) p.catch(function () {});
-			}
+		function lockLandscape() {
 			try {
 				if (screen.orientation && screen.orientation.lock) {
 					var lp = screen.orientation.lock('landscape');
 					if (lp && lp.catch) lp.catch(function () {});
 				}
 			} catch (e) {}
+		}
+		if (!doc.fullscreenElement && !doc.webkitFullscreenElement) {
+			var req = el.requestFullscreen || el.webkitRequestFullscreen;
+			if (req) {
+				try {
+					var p = req.call(el);
+					if (p && p.then) {
+						p.then(lockLandscape).catch(function () {});
+					} else {
+						lockLandscape();
+					}
+				} catch (e) {}
+			}
 		} else {
 			var ex = doc.exitFullscreen || doc.webkitExitFullscreen;
-			if (ex) ex.call(doc);
+			if (ex) {
+				try {
+					var ep = ex.call(doc);
+					if (ep && ep.catch) ep.catch(function () {});
+				} catch (e) {}
+			}
 			try {
 				if (screen.orientation && screen.orientation.unlock) {
 					screen.orientation.unlock();
