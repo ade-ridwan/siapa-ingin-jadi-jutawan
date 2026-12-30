@@ -1,6 +1,9 @@
 extends Control
 signal timeout
 
+const TIME_TEXTURE := preload("res://assets/sprites/ui/assets_time.webp")
+const PANEL_REGION := Rect2(66, 24, 956, 428)
+
 @export var duration: float = 15.0
 @export var warning_time: float = 5.0
 
@@ -13,19 +16,10 @@ var _running: bool = false
 var _paused: bool = false
 var _warning: bool = false
 var _pulse_time: float = 0.0
-var _panel_style: StyleBoxFlat
 
 func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	pivot_offset = size / 2.0
-	_panel_style = StyleBoxFlat.new()
-	_panel_style.bg_color = Color(0.027, 0.0, 0.18, 0.92)
-	_panel_style.border_color = Color(0.68, 0.8, 0.19, 1.0)
-	_panel_style.set_border_width_all(2)
-	_panel_style.set_corner_radius_all(14)
-	_panel_style.shadow_color = Color(0.0, 0.0, 0.0, 0.4)
-	_panel_style.shadow_size = 6
-	_panel_style.shadow_offset = Vector2(0, 2)
 	reset()
 
 func reset() -> void:
@@ -110,17 +104,18 @@ func _update_label() -> void:
 	time_label.text = str(int(ceil(time_left))) if time_left > 0.0 else "0"
 
 func _draw() -> void:
-	if _panel_style == null:
-		return
-	_panel_style.border_color = Color(1.0, 0.28, 0.24, 1.0) if _warning else Color(0.68, 0.8, 0.19, 1.0)
-	draw_style_box(_panel_style, Rect2(Vector2.ZERO, size))
+	var panel_tint := Color.WHITE
+	if _warning:
+		var pulse := 0.5 + 0.5 * sin(_pulse_time * 10.0)
+		panel_tint = Color(1.0, 0.78 + 0.12 * pulse, 0.74 + 0.15 * pulse, 1.0)
+	draw_texture_rect_region(TIME_TEXTURE, Rect2(Vector2.ZERO, size), PANEL_REGION, panel_tint)
 	var ratio := clampf(time_left / maxf(duration, 0.001), 0.0, 1.0)
-	var bar_x := 12.0
-	var bar_y := size.y - 11.0
-	var bar_w := size.x - 24.0
-	draw_rect(Rect2(bar_x, bar_y, bar_w, 5.0), Color(0.18, 0.42, 0.75, 0.3))
+	var bar_x := 16.0
+	var bar_y := size.y - 15.0
+	var bar_w := size.x - 32.0
+	draw_rect(Rect2(bar_x, bar_y, bar_w, 4.0), Color(0.02, 0.04, 0.14, 0.55))
 	if ratio > 0.0:
-		var bar_color := Color(1.0, 0.76, 0.28, 1.0)
+		var bar_color := Color(0.36, 0.82, 1.0, 1.0)
 		if _warning:
-			bar_color = Color(1.0, 0.28, 0.24, 1.0)
-		draw_rect(Rect2(bar_x, bar_y, bar_w * ratio, 5.0), bar_color)
+			bar_color = Color(1.0, 0.32, 0.28, 1.0)
+		draw_rect(Rect2(bar_x, bar_y, bar_w * ratio, 4.0), bar_color)

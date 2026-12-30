@@ -116,10 +116,10 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="FullscreenButton" parent="UI" instance=ExtResource("6_fullscreen")]
-offset_left = 538.0
+offset_left = 592.0
 offset_top = 8.0
-offset_right = 632.0
-offset_bottom = 34.0
+offset_right = 628.0
+offset_bottom = 44.0
 
 [node name="Transition" type="CanvasLayer" parent="." unique_id=169100252]
 layer = 20

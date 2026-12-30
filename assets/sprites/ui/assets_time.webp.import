@@ -2,23 +2,23 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cdigc6keqsrvt"
-path="res://.godot/imported/timer_clock.svg-cdb00bfde40f0a239425ca71ce7f3c68.ctex"
+uid="uid://brdrv0by31dja"
+path="res://.godot/imported/assets_time.webp-1905adfaf13a30ae17894919f60beb5b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/ui/timer_clock.svg"
-dest_files=["res://.godot/imported/timer_clock.svg-cdb00bfde40f0a239425ca71ce7f3c68.ctex"]
+source_file="res://assets/sprites/ui/assets_time.webp"
+dest_files=["res://.godot/imported/assets_time.webp-1905adfaf13a30ae17894919f60beb5b.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/high_quality_mode=0
-compress/lossy_quality=0.7
+compress/lossy_quality=0.85
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
@@ -41,6 +41,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false
