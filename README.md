@@ -4,9 +4,11 @@ Game kuis Godot 4.8 berbahasa Indonesia dengan 50 bank soal (mudah, sedang, suli
 
 ## Main di Browser
 
-https://ade-ridwan.github.io/siapa-ingin-jadi-milyarder/
+https://ade-ridwan.github.io/siapa-ingin-jadi-jutawan/
 
 Bisa dimainkan di HP maupun desktop. Gunakan tombol **FULLSCREEN** di pojok kanan atas menu / atas area permainan. Di HP, mode lanskap disarankan.
+
+> **Sekali saja saat repo baru:** buka **Settings → Pages**, lalu pada **Build and deployment → Source** pilih **GitHub Actions**. Setelah itu setiap push ke `main` otomatis deploy lewat workflow.
 
 ## Menjalankan Lokal
 
