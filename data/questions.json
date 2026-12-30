@@ -1,16 +1,6 @@
 {
 	"mudah": [
 		{
-			"question": "Bahasa pemrograman yang digunakan secara bawaan di Godot Engine adalah?",
-			"options": [
-				"GDScript",
-				"Ruby",
-				"PHP",
-				"Swift"
-			],
-			"answer": 0
-		},
-		{
 			"question": "Planet manakah yang dijuluki sebagai Planet Merah?",
 			"options": [
 				"Venus",
@@ -139,6 +129,136 @@
 				"3"
 			],
 			"answer": 2
+		},
+		{
+			"question": "Hewan darat tercepat di dunia adalah?",
+			"options": [
+				"Citah",
+				"Kuda",
+				"Singa",
+				"Rusa"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Alat yang digunakan untuk mengukur suhu adalah?",
+			"options": [
+				"Barometer",
+				"Termometer",
+				"Higrometer",
+				"Anemometer"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Warna apa yang dihasilkan dari campuran warna biru dan kuning?",
+			"options": [
+				"Merah",
+				"Hijau",
+				"Ungu",
+				"Oranye"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Benua tempat Indonesia berada adalah?",
+			"options": [
+				"Asia",
+				"Afrika",
+				"Eropa",
+				"Australia"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Apa mata uang resmi negara Indonesia?",
+			"options": [
+				"Ringgit",
+				"Peso",
+				"Rupiah",
+				"Baht"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Bagian tumbuhan yang berfungsi menyerap air dan mineral adalah?",
+			"options": [
+				"Daun",
+				"Batang",
+				"Akar",
+				"Bunga"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Apa ibu kota Provinsi Bali?",
+			"options": [
+				"Denpasar",
+				"Singaraja",
+				"Ubud",
+				"Kuta"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Tari Kecak merupakan tarian tradisional yang berasal dari daerah?",
+			"options": [
+				"Bali",
+				"Jawa Barat",
+				"Sumatra Barat",
+				"Sulawesi Selatan"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Benda langit yang memancarkan cahaya sendiri disebut?",
+			"options": [
+				"Planet",
+				"Bintang",
+				"Satelit",
+				"Komet"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Berapa jumlah pemain inti dalam satu tim sepak bola?",
+			"options": [
+				"9",
+				"10",
+				"11",
+				"12"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Vitamin yang dapat diproduksi tubuh dengan bantuan sinar matahari adalah?",
+			"options": [
+				"Vitamin A",
+				"Vitamin B",
+				"Vitamin C",
+				"Vitamin D"
+			],
+			"answer": 3
+		},
+		{
+			"question": "Berapa jumlah hari dalam satu minggu?",
+			"options": [
+				"5",
+				"6",
+				"7",
+				"8"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Ilmu yang mempelajari tentang benda-benda langit disebut?",
+			"options": [
+				"Geologi",
+				"Astronomi",
+				"Biologi",
+				"Meteorologi"
+			],
+			"answer": 1
 		}
 	],
 	"sedang": [
@@ -281,6 +401,126 @@
 				"Fermentasi"
 			],
 			"answer": 1
+		},
+		{
+			"question": "Sungai terpanjang di dunia adalah?",
+			"options": [
+				"Sungai Amazon",
+				"Sungai Nil",
+				"Sungai Yangtze",
+				"Sungai Mississippi"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Negara dengan wilayah terluas di dunia adalah?",
+			"options": [
+				"Kanada",
+				"Tiongkok",
+				"Rusia",
+				"Amerika Serikat"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Organ pernapasan utama pada manusia adalah?",
+			"options": [
+				"Jantung",
+				"Paru-paru",
+				"Hati",
+				"Ginjal"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Ilmuwan yang mengemukakan teori evolusi melalui seleksi alam adalah?",
+			"options": [
+				"Charles Darwin",
+				"Gregor Mendel",
+				"Louis Pasteur",
+				"Carl Linnaeus"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Apa ibu kota negara Prancis?",
+			"options": [
+				"Lyon",
+				"Marseille",
+				"Paris",
+				"Nice"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Apa ibu kota Provinsi Sumatera Utara?",
+			"options": [
+				"Medan",
+				"Palembang",
+				"Padang",
+				"Pekanbaru"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Unsur kimia dengan lambang Fe adalah?",
+			"options": [
+				"Tembaga",
+				"Besi",
+				"Timah",
+				"Seng"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Siapa yang dikenal sebagai penemu telepon?",
+			"options": [
+				"Thomas Edison",
+				"Nikola Tesla",
+				"Alexander Graham Bell",
+				"Guglielmo Marconi"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Candi Borobudur terletak di Provinsi?",
+			"options": [
+				"Jawa Timur",
+				"Jawa Tengah",
+				"DI Yogyakarta",
+				"Jawa Barat"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Samudra terluas di dunia adalah?",
+			"options": [
+				"Samudra Atlantik",
+				"Samudra Hindia",
+				"Samudra Pasifik",
+				"Samudra Arktik"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Planet yang dikenal sebagai Planet Bercincin adalah?",
+			"options": [
+				"Mars",
+				"Saturnus",
+				"Venus",
+				"Merkurius"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Siapa presiden pertama Amerika Serikat?",
+			"options": [
+				"Abraham Lincoln",
+				"George Washington",
+				"Thomas Jefferson",
+				"John Adams"
+			],
+			"answer": 1
 		}
 	],
 	"sulit": [
@@ -393,6 +633,136 @@
 				"12"
 			],
 			"answer": 1
+		},
+		{
+			"question": "Peristiwa Rengasdengklok terjadi pada tahun?",
+			"options": [
+				"1942",
+				"1945",
+				"1948",
+				"1949"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Pendiri Kerajaan Singasari adalah?",
+			"options": [
+				"Ken Arok",
+				"Raden Wijaya",
+				"Kertanegara",
+				"Airlangga"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Unsur kimia dengan lambang Na adalah?",
+			"options": [
+				"Nitrogen",
+				"Natrium",
+				"Nikel",
+				"Neon"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Perubahan wujud gas menjadi cair disebut?",
+			"options": [
+				"Menguap",
+				"Mengembun",
+				"Menyublim",
+				"Membeku"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Teori heliosentris yang menyatakan Matahari sebagai pusat Tata Surya dikemukakan oleh?",
+			"options": [
+				"Ptolemy",
+				"Nicolaus Copernicus",
+				"Johannes Kepler",
+				"Galileo Galilei"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Kitab suci agama Hindu adalah?",
+			"options": [
+				"Tripitaka",
+				"Weda",
+				"Avesta",
+				"Alkitab"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Pelukis terkenal asal Belanda yang menciptakan karya 'The Starry Night' adalah?",
+			"options": [
+				"Pablo Picasso",
+				"Vincent van Gogh",
+				"Claude Monet",
+				"Rembrandt"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Organel sel yang menyimpan materi genetik sel adalah?",
+			"options": [
+				"Ribosom",
+				"Lisosom",
+				"Nukleus",
+				"Vakuola"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Senyawa dengan rumus kimia NaCl dikenal sebagai?",
+			"options": [
+				"Garam dapur",
+				"Gula pasir",
+				"Soda kue",
+				"Kapur sirih"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Apa ibu kota negara Turki?",
+			"options": [
+				"Istanbul",
+				"Izmir",
+				"Ankara",
+				"Bursa"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Pemimpin Revolusi Kuba yang menggulingkan Fulgencio Batista adalah?",
+			"options": [
+				"Che Guevara",
+				"Fidel Castro",
+				"Salvador Allende",
+				"Hugo Chavez"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Tari Saman merupakan tarian tradisional yang berasal dari daerah?",
+			"options": [
+				"Aceh",
+				"Minangkabau",
+				"Bali",
+				"Papua"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Lapisan bumi yang paling luar disebut?",
+			"options": [
+				"Mantel",
+				"Inti luar",
+				"Kerak bumi",
+				"Inti dalam"
+			],
+			"answer": 2
 		}
 	],
 	"sangat_sulit": [
@@ -503,6 +873,126 @@
 				"Watt",
 				"Volt",
 				"Joule"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Ilmuwan yang menemukan hukum induksi elektromagnetik adalah?",
+			"options": [
+				"Michael Faraday",
+				"James Clerk Maxwell",
+				"Alessandro Volta",
+				"Andre-Marie Ampere"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Partikel subatom yang bermuatan negatif adalah?",
+			"options": [
+				"Proton",
+				"Neutron",
+				"Elektron",
+				"Positron"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Apa ibu kota negara Mongolia?",
+			"options": [
+				"Ulaanbaatar",
+				"Astana",
+				"Bishkek",
+				"Tashkent"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Perjanjian yang secara resmi mengakhiri Perang Dunia I adalah?",
+			"options": [
+				"Perjanjian Versailles",
+				"Perjanjian Potsdam",
+				"Perjanjian Yalta",
+				"Perjanjian Trianon"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Filsuf Yunani yang menjadi guru Alexander Agung adalah?",
+			"options": [
+				"Plato",
+				"Socrates",
+				"Aristoteles",
+				"Pythagoras"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Teori yang menyatakan alam semesta berasal dari ledakan besar disebut?",
+			"options": [
+				"Teori Relativitas",
+				"Teori Big Bang",
+				"Teori Nebula",
+				"Teori Geosentris"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Enzim di air liur yang membantu memecah amilum menjadi maltosa adalah?",
+			"options": [
+				"Pepsin",
+				"Amilase",
+				"Lipase",
+				"Tripsin"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Penemu mesin uap yang meningkatkan efisiensinya secara signifikan adalah?",
+			"options": [
+				"James Watt",
+				"Thomas Newcomen",
+				"Robert Boyle",
+				"Michael Faraday"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Satuan SI untuk muatan listrik adalah?",
+			"options": [
+				"Volt",
+				"Ampere",
+				"Coulomb",
+				"Ohm"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Kerajaan Islam pertama di Nusantara yang umumnya diyakini adalah?",
+			"options": [
+				"Samudra Pasai",
+				"Demak",
+				"Aceh",
+				"Mataram Islam"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Lapisan atmosfer yang mengandung lapisan ozon paling banyak adalah?",
+			"options": [
+				"Troposfer",
+				"Stratosfer",
+				"Mesosfer",
+				"Eksosfer"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Ilmuwan yang merumuskan hukum kekekalan massa adalah?",
+			"options": [
+				"Antoine Lavoisier",
+				"John Dalton",
+				"Dmitri Mendeleev",
+				"Robert Boyle"
 			],
 			"answer": 0
 		}

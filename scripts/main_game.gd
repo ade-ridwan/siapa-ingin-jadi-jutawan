@@ -353,7 +353,9 @@ func _handle_correct(selected_index: int) -> void:
 
 	var q_index := current_index
 	current_prize = quiz.prize_amount(q_index)
-	var just_checkpoint := quiz.is_checkpoint(q_index)
+	var is_final_question := q_index >= quiz.size() - 1
+	# Soal terakhir (checkpoint ke-3/jackpot) ditangani oleh win sequence, bukan prompt checkpoint.
+	var just_checkpoint := quiz.is_checkpoint(q_index) and not is_final_question
 	if just_checkpoint:
 		safe_prize = current_prize
 		last_checkpoint_index = q_index

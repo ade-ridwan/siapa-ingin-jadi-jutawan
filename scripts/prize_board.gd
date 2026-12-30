@@ -2,7 +2,10 @@ extends Control
 # Panel kanan: jackpot, checkpoint hadiah (awal/tengah/akhir), uang diperoleh, tangga hadiah dari bawah.
 
 const QuizDataScript = preload("res://scripts/quiz_data.gd")
-const CHECKPOINT_CAPTIONS := ["AWAL", "TENGAH", "AKHIR"]
+const MONEY_TEXTURE := preload("res://assets/sprites/ui/bg-money-list-2.webp")
+const MONEY_BLUE_REGION := Rect2(65, 117, 1214, 109)
+const MONEY_GOLD_REGION := Rect2(65, 373, 1214, 109)
+const MONEY_GREEN_REGION := Rect2(65, 500, 1214, 109)
 
 @onready var jackpot_label: Label = $JackpotLabel
 @onready var jackpot_tiers: HBoxContainer = $JackpotTiers
@@ -15,23 +18,33 @@ var _row_amount_labels: Array[Label] = []
 var _checkpoint_indices: Array[int] = []
 var _tier_cards: Array[PanelContainer] = []
 var _tier_amount_labels: Array[Label] = []
-var _style_done: StyleBoxFlat
-var _style_current: StyleBoxFlat
-var _style_future: StyleBoxFlat
-var _style_checkpoint: StyleBoxFlat
+var _style_future: StyleBoxTexture
+var _style_active: StyleBoxTexture
+var _style_sparkle: StyleBoxTexture
 var _style_tier: StyleBoxFlat
 var _style_tier_done: StyleBoxFlat
 var _win_tween: Tween
 
 func _ready() -> void:
-	_style_done = _make_row_style(Color(0.05, 0.25, 0.14, 0.65), Color(0.25, 0.85, 0.45, 0.8))
-	_style_current = _make_row_style(Color(0.28, 0.18, 0.03, 0.9), Color(1.0, 0.72, 0.22, 1.0))
-	_style_future = _make_row_style(Color(0.06, 0.09, 0.24, 0.55), Color(0.2, 0.32, 0.6, 0.35))
-	_style_checkpoint = _make_row_style(Color(0.07, 0.12, 0.3, 0.7), Color(1.0, 0.72, 0.22, 0.55))
-	_style_tier = _make_row_style(Color(0.08, 0.1, 0.28, 0.85), Color(1.0, 0.72, 0.22, 0.55))
-	_style_tier_done = _make_row_style(Color(0.05, 0.25, 0.14, 0.85), Color(0.25, 0.85, 0.45, 0.9))
+	_style_future = _make_plaque_style(MONEY_BLUE_REGION)
+	_style_active = _make_plaque_style(MONEY_GREEN_REGION)
+	_style_sparkle = _make_plaque_style(MONEY_GOLD_REGION)
+	_style_tier = _make_card_style(Color(0.08, 0.1, 0.28, 0.85), Color(1.0, 0.72, 0.22, 0.55))
+	_style_tier_done = _make_card_style(Color(0.05, 0.25, 0.14, 0.85), Color(0.25, 0.85, 0.45, 0.9))
 
-func _make_row_style(bg: Color, border: Color) -> StyleBoxFlat:
+func _make_plaque_style(region: Rect2, tint: Color = Color.WHITE) -> StyleBoxTexture:
+	var style := StyleBoxTexture.new()
+	style.texture = MONEY_TEXTURE
+	style.region_rect = region
+	style.modulate_color = tint
+	style.content_margin_left = 12.0
+	style.content_margin_right = 12.0
+	style.content_margin_top = 0.0
+	style.content_margin_bottom = 0.0
+	return style
+
+
+func _make_card_style(bg: Color, border: Color) -> StyleBoxFlat:
 	var style := StyleBoxFlat.new()
 	style.bg_color = bg
 	style.border_color = border
@@ -61,16 +74,16 @@ func setup(prizes: Array[String], checkpoints: Array[int], jackpot_amount: int) 
 	# Tangga hadiah dari bawah ke atas: baris terbawah = hadiah soal 1.
 	for actual_index in range(prizes.size() - 1, -1, -1):
 		var panel := PanelContainer.new()
-		panel.custom_minimum_size = Vector2(0, 23)
+		panel.custom_minimum_size = Vector2(0, 15)
 		panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		var box := HBoxContainer.new()
-		box.add_theme_constant_override("separation", 4)
+		box.add_theme_constant_override("separation", 3)
 		var idx := Label.new()
 		idx.text = str(actual_index + 1)
-		idx.custom_minimum_size.x = 16
+		idx.custom_minimum_size.x = 14
 		idx.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		idx.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-		idx.add_theme_font_size_override("font_size", 9)
+		idx.add_theme_font_size_override("font_size", 8)
 		idx.add_theme_color_override("font_outline_color", Color(0.02, 0.03, 0.1, 1))
 		idx.add_theme_constant_override("outline_size", 2)
 		var amount := Label.new()
@@ -78,7 +91,7 @@ func setup(prizes: Array[String], checkpoints: Array[int], jackpot_amount: int) 
 		amount.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		amount.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 		amount.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-		amount.add_theme_font_size_override("font_size", 10)
+		amount.add_theme_font_size_override("font_size", 8)
 		amount.add_theme_color_override("font_outline_color", Color(0.02, 0.03, 0.1, 1))
 		amount.add_theme_constant_override("outline_size", 2)
 		box.add_child(idx)
@@ -96,29 +109,18 @@ func _build_checkpoint_cards(prizes: Array[String]) -> void:
 		var idx := _checkpoint_indices[i]
 		var card := PanelContainer.new()
 		card.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		card.custom_minimum_size = Vector2(0, 25)
+		card.custom_minimum_size = Vector2(0, 22)
 		card.add_theme_stylebox_override("panel", _style_tier)
-		var box := VBoxContainer.new()
-		box.add_theme_constant_override("separation", -3)
-		box.alignment = BoxContainer.ALIGNMENT_CENTER
-		var caption := Label.new()
-		caption.text = CHECKPOINT_CAPTIONS[i] if i < CHECKPOINT_CAPTIONS.size() else "CP %d" % (i + 1)
-		caption.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		caption.add_theme_font_size_override("font_size", 7)
-		caption.add_theme_color_override("font_color", Color(0.72, 0.9, 1, 0.95))
-		caption.add_theme_color_override("font_outline_color", Color(0.03, 0.05, 0.15, 1))
-		caption.add_theme_constant_override("outline_size", 2)
 		var amount := Label.new()
 		var value := QuizDataScript.parse_prize(prizes[idx]) if idx < prizes.size() else 0
 		amount.text = QuizDataScript.format_compact(value)
 		amount.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		amount.add_theme_font_size_override("font_size", 8)
+		amount.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		amount.add_theme_font_size_override("font_size", 10)
 		amount.add_theme_color_override("font_color", Color(1.0, 0.88, 0.45, 1.0))
 		amount.add_theme_color_override("font_outline_color", Color(0.16, 0.08, 0.01, 1))
 		amount.add_theme_constant_override("outline_size", 2)
-		box.add_child(caption)
-		box.add_child(amount)
-		card.add_child(box)
+		card.add_child(amount)
 		jackpot_tiers.add_child(card)
 		_tier_cards.append(card)
 		_tier_amount_labels.append(amount)
@@ -138,19 +140,22 @@ func update_state(current_index: int, earned: int, won: bool, finished: bool = f
 		var panel := _row_panels[display_pos]
 		var idx := _row_index_labels[display_pos]
 		var amount := _row_amount_labels[display_pos]
-		var style: StyleBoxFlat
+		var is_special := actual_index == row_count - 1 or _checkpoint_indices.has(actual_index)
+		var style: StyleBoxTexture
+		if state == "current":
+			style = _style_active
+		elif is_special:
+			style = _style_sparkle
+		else:
+			style = _style_future
 		var text_color: Color
 		match state:
 			"done":
-				style = _style_done
-				text_color = Color(0.7, 1.0, 0.8, 1.0)
+				text_color = Color(0.78, 1.0, 0.84, 1.0)
 			"current":
-				style = _style_current
-				text_color = Color(1.0, 0.9, 0.6, 1.0)
+				text_color = Color(1.0, 1.0, 1.0, 1.0)
 			_:
-				var is_cp := _checkpoint_indices.has(actual_index)
-				style = _style_checkpoint if is_cp else _style_future
-				text_color = Color(0.72, 0.86, 1.0, 0.9) if is_cp else Color(0.68, 0.8, 1.0, 0.85)
+				text_color = Color(0.95, 0.97, 1.0, 0.95) if is_special else Color(0.72, 0.84, 1.0, 0.9)
 		panel.add_theme_stylebox_override("panel", style)
 		idx.add_theme_color_override("font_color", text_color)
 		amount.add_theme_color_override("font_color", text_color)

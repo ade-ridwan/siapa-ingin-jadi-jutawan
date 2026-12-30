@@ -3,6 +3,7 @@ signal timeout
 
 const TIME_TEXTURE := preload("res://assets/sprites/ui/assets_time.webp")
 const PANEL_REGION := Rect2(66, 24, 956, 428)
+const PANEL_RECT := Rect2(0, 4, 102, 46)
 
 @export var duration: float = 15.0
 @export var warning_time: float = 5.0
@@ -108,11 +109,11 @@ func _draw() -> void:
 	if _warning:
 		var pulse := 0.5 + 0.5 * sin(_pulse_time * 10.0)
 		panel_tint = Color(1.0, 0.78 + 0.12 * pulse, 0.74 + 0.15 * pulse, 1.0)
-	draw_texture_rect_region(TIME_TEXTURE, Rect2(Vector2.ZERO, size), PANEL_REGION, panel_tint)
+	draw_texture_rect_region(TIME_TEXTURE, PANEL_RECT, PANEL_REGION, panel_tint)
 	var ratio := clampf(time_left / maxf(duration, 0.001), 0.0, 1.0)
-	var bar_x := 16.0
-	var bar_y := size.y - 15.0
-	var bar_w := size.x - 32.0
+	var bar_x := 20.0
+	var bar_y := 36.0
+	var bar_w := 60.0
 	draw_rect(Rect2(bar_x, bar_y, bar_w, 4.0), Color(0.02, 0.04, 0.14, 0.55))
 	if ratio > 0.0:
 		var bar_color := Color(0.36, 0.82, 1.0, 1.0)

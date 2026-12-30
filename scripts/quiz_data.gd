@@ -5,25 +5,30 @@ extends RefCounted
 const QUESTIONS_PATH := "res://data/questions.json"
 # Jumlah soal yang diambil dari tiap kelompok kesulitan per permainan (total 10).
 const GROUP_CONFIG := [
-	{"key": "mudah", "count": 3},
-	{"key": "sedang", "count": 3},
-	{"key": "sulit", "count": 2},
-	{"key": "sangat_sulit", "count": 2},
+	{"key": "mudah", "count": 5},
+	{"key": "sedang", "count": 4},
+	{"key": "sulit", "count": 3},
+	{"key": "sangat_sulit", "count": 3},
 ]
 const PRIZE_LADDER := [
+	"Rp 100.000",
+	"Rp 250.000",
+	"Rp 500.000",
 	"Rp 1.000.000",
 	"Rp 5.000.000",
+	"Rp 6.000.000",
+	"Rp 7.000.000",
+	"Rp 8.000.000",
+	"Rp 9.000.000",
 	"Rp 10.000.000",
-	"Rp 25.000.000",
 	"Rp 50.000.000",
 	"Rp 100.000.000",
-	"Rp 200.000.000",
-	"Rp 300.000.000",
+	"Rp 250.000.000",
 	"Rp 500.000.000",
 	"Rp 1.000.000.000",
 ]
-# Level soal (1-based) yang menjadi checkpoint aman. Soal terakhir adalah jackpot, bukan checkpoint.
-const CHECKPOINT_LEVELS := [3, 6, 9]
+# Level soal (1-based) yang menjadi checkpoint aman.
+const CHECKPOINT_LEVELS := [5, 10, 15]
 
 var banks: Dictionary = {}
 var questions: Array = []
@@ -113,7 +118,7 @@ func checkpoint_indices() -> Array[int]:
 	var result: Array[int] = []
 	for level in CHECKPOINT_LEVELS:
 		var idx: int = level - 1
-		if idx >= 0 and idx < questions.size() - 1 and not result.has(idx):
+		if idx >= 0 and idx < questions.size() and not result.has(idx):
 			result.append(idx)
 	return result
 
