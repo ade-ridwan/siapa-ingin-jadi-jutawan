@@ -66,6 +66,8 @@ var _design_fullscreen_pos: Vector2
 var _design_board_pos: Vector2
 var _design_play_again_pos: Vector2
 var _design_lifeline_positions: Array[Vector2] = []
+var _design_bg_pos: Vector2
+var _design_bg_scale: Vector2
 var _question_tween: Tween
 var _shake_tween: Tween
 var _ambient_tween: Tween
@@ -83,6 +85,8 @@ func _ready() -> void:
 	_design_lifeline_positions = [btn_audience.position, btn_fifty.position, btn_phone.position]
 	_host_base_pos = host_sprite.position
 	_contestant_base_pos = contestant.position
+	_design_bg_pos = background.position
+	_design_bg_scale = background.scale
 	_bg_base_scale = background.scale
 	question_label.pivot_offset = question_label.size / 2.0
 	camera.make_current()
@@ -124,12 +128,33 @@ func _apply_layout() -> void:
 	if answer_options != null:
 		answer_options.set_layout_offset(off)
 
-	var tex_size := background.texture.get_size()
-	if tex_size.x > 0.0 and tex_size.y > 0.0:
-		var cover := maxf(view.x / tex_size.x, view.y / tex_size.y) * 1.03
-		_bg_base_scale = Vector2(cover, cover)
-	background.position = Vector2(320, 180)
+	# Pertahankan komposisi background asli 16:9; perbesar hanya secukupnya
+	# di sekitar pusat kamera agar menutupi seluruh viewport tanpa menggeser
+	# posisi host/contestant terhadap panggung background.
+	var anchor := CAMERA_OVERVIEW_POS
+	var half_tex := background.texture.get_size() * 0.5
+	var rel_center := _design_bg_pos - anchor
+	var base_half := half_tex * _design_bg_scale
+	var ext_x_right := rel_center.x + base_half.x
+	var ext_x_left := -(rel_center.x - base_half.x)
+	var ext_y_bottom := rel_center.y + base_half.y
+	var ext_y_top := -(rel_center.y - base_half.y)
+	var need_x := view.x * 0.5
+	var need_y := view.y * 0.5
+	var bg_k := 1.0
+	if ext_x_right > 0.0:
+		bg_k = maxf(bg_k, need_x / ext_x_right)
+	if ext_x_left > 0.0:
+		bg_k = maxf(bg_k, need_x / ext_x_left)
+	if ext_y_bottom > 0.0:
+		bg_k = maxf(bg_k, need_y / ext_y_bottom)
+	if ext_y_top > 0.0:
+		bg_k = maxf(bg_k, need_y / ext_y_top)
+	if bg_k > 1.0:
+		bg_k *= 1.02
+	_bg_base_scale = _design_bg_scale * bg_k
 	background.scale = _bg_base_scale
+	background.position = anchor + rel_center * bg_k
 	if _ambient_tween and _ambient_tween.is_valid():
 		_ambient_tween.kill()
 		_start_ambient()
