@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=6 format=3]
 
 [ext_resource type="Script" path="res://scripts/lifeline_popup.gd" id="1_script"]
 [ext_resource type="PackedScene" uid="uid://bhmu0h6t4l3kw" path="res://scenes/ui/btn_option.tscn" id="2_btn"]
@@ -17,6 +17,20 @@ corner_radius_bottom_left = 16
 shadow_color = Color(0, 0, 0, 0.5)
 shadow_size = 10
 shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vote_bg"]
+bg_color = Color(0.06, 0.09, 0.24, 0.85)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vote_fill"]
+bg_color = Color(0.95, 0.72, 0.25, 0.95)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
 
 [node name="LifelinePopup" type="Control"]
 visible = false
@@ -105,6 +119,33 @@ text = "Saran belum tentu benar. Tetap periksa dan putuskan sendiri!"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
+
+[node name="VotingBox" type="VBoxContainer" parent="Panel"]
+offset_left = 60.0
+offset_top = 76.0
+offset_right = 320.0
+offset_bottom = 142.0
+mouse_filter = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="VotingLabel" type="Label" parent="Panel/VotingBox"]
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.72, 0.9, 1, 1)
+theme_override_colors/font_outline_color = Color(0.03, 0.05, 0.15, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 11
+text = "PENONTON SEDANG MEMILIH..."
+horizontal_alignment = 1
+
+[node name="VotingProgress" type="ProgressBar" parent="Panel/VotingBox"]
+custom_minimum_size = Vector2(0, 14)
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_vote_bg")
+theme_override_styles/fill = SubResource("StyleBoxFlat_vote_fill")
+max_value = 1.0
+step = 0.001
+show_percentage = false
 
 [node name="BtnClose" parent="Panel" instance=ExtResource("2_btn")]
 offset_left = 110.0

@@ -14,6 +14,8 @@ const HostController = preload("res://scripts/host_controller.gd")
 @onready var wrong_sound: AudioStreamPlayer2D = $Wrong
 @onready var main_theme: AudioStreamPlayer2D = $MainTheme
 @onready var jackpot_sound: AudioStreamPlayer2D = $Jackpot
+@onready var phone_sound: AudioStreamPlayer2D = $PhoneSound
+@onready var play_start_sound: AudioStreamPlayer2D = $PlayStart
 @onready var contestant: AnimatedSprite2D = $Contestant
 @onready var host_sprite: AnimatedSprite2D = $Host
 @onready var question_label: RichTextLabel = $UI/QuestionLabel
@@ -44,6 +46,8 @@ const PLAY_AREA_CENTER_X := PLAY_AREA_RIGHT * 0.5
 const HOST_CAMERA_SCREEN_Y := 104.0
 const CAMERA_DURATION := 0.45
 const DESIGN_SIZE := Vector2(640, 360)
+const LIFELINE_SOUND_DB := 8.0
+const MAIN_THEME_DUCK_DB := -10.0
 const LETTERS := ["A", "B", "C", "D"]
 
 var quiz := QuizData.new()
@@ -73,6 +77,7 @@ var _shake_tween: Tween
 var _ambient_tween: Tween
 var _camera_tween: Tween
 var _play_again_tween: Tween
+var _theme_duck_tween: Tween
 
 func _ready() -> void:
 	quiz.load_from()
@@ -257,6 +262,7 @@ func show_question() -> void:
 	_zoom_camera_to_host()
 
 	if not main_theme.playing:
+		main_theme.volume_db = 0.0
 		main_theme.play()
 	is_answering = false
 	contestant.play("think")
@@ -318,10 +324,40 @@ func _lettered_options(options: Array) -> Array[String]:
 		out.append("%s. %s" % [letter, str(options[i])])
 	return out
 
+func _set_theme_duck(duck: bool) -> void:
+	if _theme_duck_tween and _theme_duck_tween.is_valid():
+		_theme_duck_tween.kill()
+	_theme_duck_tween = create_tween()
+	_theme_duck_tween.tween_property(main_theme, "volume_db", MAIN_THEME_DUCK_DB if duck else 0.0, 0.15)
+
+func _start_lifeline_sound() -> void:
+	if phone_sound.stream is AudioStreamMP3:
+		phone_sound.stream.loop = true
+	phone_sound.stop()
+	phone_sound.volume_db = LIFELINE_SOUND_DB
+	phone_sound.attenuation = 0.0
+	phone_sound.play()
+	_set_theme_duck(true)
+
+func _stop_lifeline_sound() -> void:
+	phone_sound.stop()
+	phone_sound.volume_db = LIFELINE_SOUND_DB
+	_set_theme_duck(false)
+
+func _stop_all_audio() -> void:
+	if _theme_duck_tween and _theme_duck_tween.is_valid():
+		_theme_duck_tween.kill()
+	main_theme.volume_db = 0.0
+	for player in [main_theme, correct_sound, wrong_sound, jackpot_sound, phone_sound, play_start_sound]:
+		if player:
+			player.stop()
+			player.volume_db = 0.0
+
 func _use_fifty() -> void:
 	if not _can_use_lifeline("fifty"):
 		return
 	_mark_lifeline_used(btn_fifty, "fifty")
+	_start_lifeline_sound()
 	var q := quiz.get_question(current_index)
 	var correct := int(q["answer"])
 	var wrongs: Array[int] = []
@@ -330,6 +366,9 @@ func _use_fifty() -> void:
 			wrongs.append(i)
 	wrongs.shuffle()
 	answer_options.eliminate([wrongs[0], wrongs[1]])
+	await get_tree().create_timer(1.3).timeout
+	if not lifeline_popup.visible:
+		_stop_lifeline_sound()
 
 func _build_audience_poll(correct_index: int) -> Array[int]:
 	var percents: Array[int] = [0, 0, 0, 0]
@@ -365,8 +404,10 @@ func _use_audience() -> void:
 	var correct := int(q["answer"])
 	var percents := _build_audience_poll(correct)
 	var labels := _lettered_options(q["options"])
+	_start_lifeline_sound()
 	countdown.pause()
 	await lifeline_popup.show_audience(labels, percents)
+	_stop_lifeline_sound()
 	if is_answering:
 		countdown.resume()
 
@@ -384,8 +425,10 @@ func _use_phone() -> void:
 				wrongs.append(i)
 		suggestion = wrongs[randi() % wrongs.size()]
 	var labels := _lettered_options(q["options"])
+	_start_lifeline_sound()
 	countdown.pause()
 	await lifeline_popup.show_phone(labels, suggestion)
+	_stop_lifeline_sound()
 	if is_answering:
 		countdown.resume()
 
@@ -396,6 +439,7 @@ func _on_answer_pressed(selected_index: int) -> void:
 		return
 	is_answering = false
 	countdown.stop()
+	_stop_lifeline_sound()
 	_zoom_camera_to_contestant()
 	_fade_question_label_for_zoom()
 
@@ -469,6 +513,7 @@ func _on_time_up() -> void:
 	if not is_answering:
 		return
 	is_answering = false
+	_stop_lifeline_sound()
 	countdown.mark_time_up()
 	var correct_index: int = int(quiz.get_question(current_index)["answer"])
 	var message := "WAKTU HABIS! Hadiah: %s" % QuizData.format_prize(safe_prize) if safe_prize > 0 else "WAKTU HABIS! Tidak mendapat hadiah."
@@ -583,6 +628,11 @@ func _on_play_again_pressed() -> void:
 	if play_again_button.disabled:
 		return
 	play_again_button.disabled = true
+	_stop_all_audio()
+	play_start_sound.volume_db = 0.0
+	play_start_sound.attenuation = 0.0
+	play_start_sound.play()
+	await play_start_sound.finished
 	get_tree().change_scene_to_file("res://scenes/MainGame.tscn")
 
 func _celebrate_win_pulse() -> void:
@@ -595,9 +645,13 @@ func _stop_player(player: AudioStreamPlayer2D) -> void:
 	player.volume_db = 0.0
 
 func _play_jackpot_sound() -> void:
+	if _theme_duck_tween and _theme_duck_tween.is_valid():
+		_theme_duck_tween.kill()
 	main_theme.stop()
+	main_theme.volume_db = 0.0
 	correct_sound.stop()
 	wrong_sound.stop()
+	phone_sound.stop()
 	jackpot_sound.stop()
 	jackpot_sound.volume_db = 0.0
 	jackpot_sound.attenuation = 0.0

@@ -8,7 +8,11 @@ signal closed
 @onready var bars: VBoxContainer = $Panel/BarsContainer
 @onready var suggestion_label: Label = $Panel/SuggestionLabel
 @onready var phone_note_label: Label = $Panel/PhoneNoteLabel
+@onready var voting_box: VBoxContainer = $Panel/VotingBox
+@onready var voting_progress: ProgressBar = $Panel/VotingBox/VotingProgress
 @onready var close_btn: Button = $Panel/BtnClose
+
+const VOTING_DELAY := 2.0
 
 var _busy: bool = false
 var _closing: bool = false
@@ -17,6 +21,7 @@ var _panel_base_pos: Vector2
 
 func _ready() -> void:
 	visible = false
+	voting_box.visible = false
 	_panel_base_pos = panel.position
 	close_btn.pressed.connect(_on_close_pressed)
 	_build_bars()
@@ -89,11 +94,13 @@ func _close() -> void:
 func show_audience(option_texts: Array[String], percentages: Array[int]) -> void:
 	_closing = false
 	_busy = true
-	title_label.text = "HASIL POLLING PENONTON"
-	sub_label.text = "Beginilah pilihan audiens saat ini"
-	bars.visible = true
+	title_label.text = "POLLING PENONTON"
+	sub_label.text = "Penonton sedang memilih jawaban..."
+	bars.visible = false
 	suggestion_label.visible = false
 	phone_note_label.visible = false
+	voting_box.visible = true
+	voting_progress.value = 0.0
 	close_btn.text = "TUTUP"
 	close_btn.disabled = true
 	for i in _bar_rows.size():
@@ -106,6 +113,15 @@ func show_audience(option_texts: Array[String], percentages: Array[int]) -> void
 		pct_label.text = "%d%%" % pct
 		bar.value = 0
 	await _open()
+	var vote_tween := create_tween()
+	vote_tween.tween_property(voting_progress, "value", 1.0, VOTING_DELAY).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	await vote_tween.finished
+	if _closing or not visible:
+		return
+	voting_box.visible = false
+	title_label.text = "HASIL POLLING PENONTON"
+	sub_label.text = "Beginilah pilihan audiens saat ini"
+	bars.visible = true
 	var tween := create_tween().set_parallel(true)
 	for i in _bar_rows.size():
 		var row := _bar_rows[i]
@@ -123,6 +139,7 @@ func show_phone(option_texts: Array[String], suggested_index: int) -> void:
 	title_label.text = "MENGHUBUNGI TEMAN..."
 	sub_label.text = "Temanmu sedang dihubungi, tunggu sebentar..."
 	bars.visible = false
+	voting_box.visible = false
 	suggestion_label.visible = false
 	phone_note_label.visible = false
 	close_btn.text = "TUTUP"

@@ -1,1000 +1,1010 @@
 {
 	"mudah": [
 		{
-			"question": "Planet manakah yang dijuluki sebagai Planet Merah?",
+			"question": "Apa ibu kota Provinsi Jawa Barat?",
 			"options": [
-				"Venus",
-				"Mars",
-				"Jupiter",
-				"Saturnus"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Siapakah penemu bola lampu pijar komersial?",
-			"options": [
-				"Nikola Tesla",
-				"Albert Einstein",
-				"Thomas Edison",
-				"Isaac Newton"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Ibu kota Provinsi Jawa Timur adalah?",
-			"options": [
-				"Surabaya",
-				"Malang",
-				"Semarang",
-				"Bandung"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Hewan berkantung yang menjadi ikon khas Australia adalah?",
-			"options": [
-				"Kanguru",
-				"Zebra",
-				"Panda",
-				"Unta"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Apa warna bendera negara Indonesia?",
-			"options": [
-				"Merah Putih",
-				"Biru Putih",
-				"Merah Kuning",
-				"Hitam Putih"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Berapa jumlah kaki seekor laba-laba?",
-			"options": [
-				"6",
-				"8",
-				"10",
-				"12"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Hari Kemerdekaan Republik Indonesia diperingati pada tanggal?",
-			"options": [
-				"17 Agustus 1945",
-				"1 Juni 1945",
-				"28 Oktober 1928",
-				"10 November 1945"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Apa ibu kota negara Indonesia?",
-			"options": [
+				"Bogor",
 				"Bandung",
-				"Surabaya",
-				"Jakarta",
-				"Medan"
+				"Bekasi",
+				"Cirebon"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Hewan mamalia terbesar yang hidup di laut adalah?",
+			"options": [
+				"Hiu Paus",
+				"Lumba-lumba",
+				"Paus Biru",
+				"Anjing Laut"
 			],
 			"answer": 2
 		},
 		{
-			"question": "Alat musik tradisional angklung berasal dari daerah?",
+			"question": "Berapa jumlah provinsi di Indonesia hingga saat ini (setelah pemekaran Papua)?",
 			"options": [
-				"Jawa Barat",
-				"Bali",
-				"Papua",
-				"Sumatra Utara"
+				"34",
+				"36",
+				"38",
+				"40"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Apa nama mata uang resmi negara Amerika Serikat?",
+			"options": [
+				"Euro",
+				"Poundsterling",
+				"Dolar AS",
+				"Yen"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Hari Pendidikan Nasional di Indonesia diperingati setiap tanggal?",
+			"options": [
+				"2 Mei",
+				"21 April",
+				"20 Mei",
+				"10 November"
 			],
 			"answer": 0
 		},
 		{
-			"question": "Planet manakah yang paling dekat dengan Matahari?",
+			"question": "Alat musik tradisional gamelan umumnya terbuat dari logam atau perunggu dan berasal dari?",
 			"options": [
-				"Merkurius",
+				"Kalimantan",
+				"Jawa dan Bali",
+				"Sulawesi",
+				"Papua"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Gas yang paling banyak terdapat di atmosfer Bumi adalah?",
+			"options": [
+				"Oksigen",
+				"Karbon dioksida",
+				"Nitrogen",
+				"Argon"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Rumah adat Gadang berasal dari provinsi?",
+			"options": [
+				"Sumatra Barat",
+				"Aceh",
+				"Riau",
+				"Lampung"
+			],
+			"answer": 0
+		},
+		{
+			"question": "Siapakah tokoh yang dikenal sebagai Bapak Pendidikan Nasional Indonesia?",
+			"options": [
+				"Soekarno",
+				"Ki Hajar Dewantara",
+				"R.A. Kartini",
+				"Mohammad Hatta"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa nama planet yang menjadi tempat tinggal manusia?",
+			"options": [
+				"Mars",
 				"Venus",
 				"Bumi",
-				"Mars"
+				"Jupiter"
 			],
-			"answer": 0
+			"answer": 2
 		},
 		{
-			"question": "Apa lambang negara Indonesia?",
+			"question": "Pada suhu berapa air murni mendidih pada tekanan normal?",
 			"options": [
-				"Garuda Pancasila",
-				"Tugu Monas",
-				"Bunga Melati",
-				"Candi Borobudur"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Pada suhu berapa air murni membeku pada tekanan normal?",
-			"options": [
-				"0°C",
-				"10°C",
 				"50°C",
+				"80°C",
+				"90°C",
 				"100°C"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Bilangan prima terkecil adalah?",
-			"options": [
-				"0",
-				"1",
-				"2",
-				"3"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Hewan darat tercepat di dunia adalah?",
-			"options": [
-				"Citah",
-				"Kuda",
-				"Singa",
-				"Rusa"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Alat yang digunakan untuk mengukur suhu adalah?",
-			"options": [
-				"Barometer",
-				"Termometer",
-				"Higrometer",
-				"Anemometer"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Warna apa yang dihasilkan dari campuran warna biru dan kuning?",
-			"options": [
-				"Merah",
-				"Hijau",
-				"Ungu",
-				"Oranye"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Benua tempat Indonesia berada adalah?",
-			"options": [
-				"Asia",
-				"Afrika",
-				"Eropa",
-				"Australia"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Apa mata uang resmi negara Indonesia?",
-			"options": [
-				"Ringgit",
-				"Peso",
-				"Rupiah",
-				"Baht"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Bagian tumbuhan yang berfungsi menyerap air dan mineral adalah?",
-			"options": [
-				"Daun",
-				"Batang",
-				"Akar",
-				"Bunga"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Apa ibu kota Provinsi Bali?",
-			"options": [
-				"Denpasar",
-				"Singaraja",
-				"Ubud",
-				"Kuta"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Tari Kecak merupakan tarian tradisional yang berasal dari daerah?",
-			"options": [
-				"Bali",
-				"Jawa Barat",
-				"Sumatra Barat",
-				"Sulawesi Selatan"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Benda langit yang memancarkan cahaya sendiri disebut?",
-			"options": [
-				"Planet",
-				"Bintang",
-				"Satelit",
-				"Komet"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Berapa jumlah pemain inti dalam satu tim sepak bola?",
-			"options": [
-				"9",
-				"10",
-				"11",
-				"12"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Vitamin yang dapat diproduksi tubuh dengan bantuan sinar matahari adalah?",
-			"options": [
-				"Vitamin A",
-				"Vitamin B",
-				"Vitamin C",
-				"Vitamin D"
 			],
 			"answer": 3
 		},
 		{
-			"question": "Berapa jumlah hari dalam satu minggu?",
+			"question": "Hewan pemakan tumbuhan disebut?",
 			"options": [
-				"5",
-				"6",
-				"7",
-				"8"
+				"Karnivora",
+				"Herbivora",
+				"Omnivora",
+				"Insektivora"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Berapa jumlah sudut pada bangun datar segitiga?",
+			"options": [
+				"2",
+				"3",
+				"4",
+				"5"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa warna yang dihasilkan dari campuran warna merah dan kuning?",
+			"options": [
+				"Hijau",
+				"Ungu",
+				"Oranye",
+				"Cokelat"
 			],
 			"answer": 2
 		},
 		{
-			"question": "Ilmu yang mempelajari tentang benda-benda langit disebut?",
+			"question": "Ibu kota negara Malaysia adalah?",
 			"options": [
-				"Geologi",
-				"Astronomi",
-				"Biologi",
-				"Meteorologi"
+				"Penang",
+				"Kuala Lumpur",
+				"Johor Bahru",
+				"Kuching"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Makanan khas rendang berasal dari provinsi?",
+			"options": [
+				"Sumatra Selatan",
+				"Sumatra Barat",
+				"Jambi",
+				"Bengkulu"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Indra manusia yang berfungsi untuk mendengar adalah?",
+			"options": [
+				"Mata",
+				"Hidung",
+				"Telinga",
+				"Kulit"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Berapa jumlah bulan dalam satu tahun?",
+			"options": [
+				"10",
+				"11",
+				"12",
+				"13"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Olahraga yang menggunakan raket dan kok disebut?",
+			"options": [
+				"Tenis",
+				"Bulu tangkis",
+				"Squash",
+				"Tenis meja"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Bunga nasional Indonesia yang dijuluki Puspa Bangsa adalah?",
+			"options": [
+				"Mawar",
+				"Anggrek Bulan",
+				"Melati Putih",
+				"Padma Raksasa"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Bagian tubuh ikan yang digunakan untuk bernapas di dalam air adalah?",
+			"options": [
+				"Paru-paru",
+				"Insang",
+				"Sirip",
+				"Sisik"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa ibu kota Provinsi Sulawesi Selatan?",
+			"options": [
+				"Manado",
+				"Palu",
+				"Makassar",
+				"Kendari"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Semboyan negara Indonesia yang tertulis pada pita Garuda Pancasila adalah?",
+			"options": [
+				"Tut Wuri Handayani",
+				"Bhinneka Tunggal Ika",
+				"Ing Ngarsa Sung Tuladha",
+				"Pancasila Abadi"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Alat untuk mengukur waktu disebut?",
+			"options": [
+				"Penggaris",
+				"Timbangan",
+				"Jam",
+				"Termometer"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Siapakah tokoh proklamator sekaligus Wakil Presiden pertama Indonesia?",
+			"options": [
+				"Soeharto",
+				"Mohammad Hatta",
+				"Sutan Sjahrir",
+				"Tan Malaka"
 			],
 			"answer": 1
 		}
 	],
 	"sedang": [
 		{
-			"question": "Sungai terpanjang di Pulau Kalimantan adalah?",
+			"question": "Apa nama selat yang memisahkan Pulau Jawa dan Pulau Sumatra?",
 			"options": [
-				"Kapuas",
-				"Barito",
-				"Mahakam",
-				"Musi"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Planet terbesar di Tata Surya adalah?",
-			"options": [
-				"Bumi",
-				"Saturnus",
-				"Jupiter",
-				"Neptunus"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Bahasa resmi negara Brasil adalah?",
-			"options": [
-				"Spanyol",
-				"Portugis",
-				"Prancis",
-				"Inggris"
+				"Selat Bali",
+				"Selat Sunda",
+				"Selat Makassar",
+				"Selat Karimata"
 			],
 			"answer": 1
 		},
 		{
-			"question": "Siapa presiden pertama Republik Indonesia?",
+			"question": "Apa ibu kota negara Korea Selatan?",
 			"options": [
-				"Soekarno",
-				"Mohammad Hatta",
-				"Soeharto",
-				"B.J. Habibie"
+				"Busan",
+				"Incheon",
+				"Seoul",
+				"Pyongyang"
 			],
-			"answer": 0
+			"answer": 2
 		},
 		{
-			"question": "Apa nama zat kimia yang memiliki lambang Au?",
+			"question": "Siapakah penulis novel 'Laskar Pelangi'?",
 			"options": [
-				"Perak",
-				"Tembaga",
+				"Tere Liye",
+				"Andrea Hirata",
+				"Pramoedya Ananta Toer",
+				"Dee Lestari"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Unsur kimia dengan lambang O adalah?",
+			"options": [
 				"Emas",
-				"Aluminium"
+				"Oksigen",
+				"Osmium",
+				"Oganeson"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Monumen Nasional (Monas) terletak di kota?",
+			"options": [
+				"Bandung",
+				"Surabaya",
+				"Jakarta",
+				"Yogyakarta"
 			],
 			"answer": 2
 		},
 		{
-			"question": "Pada tahun berapa manusia pertama kali mendarat di Bulan?",
+			"question": "Negara yang dijuluki Negeri Matahari Terbit adalah?",
 			"options": [
-				"1965",
-				"1969",
-				"1972",
-				"1959"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Organ tubuh manusia yang berfungsi memompa darah adalah?",
-			"options": [
-				"Paru-paru",
-				"Hati",
-				"Jantung",
-				"Ginjal"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Benua terluas di dunia adalah?",
-			"options": [
-				"Afrika",
-				"Asia",
-				"Amerika Utara",
-				"Eropa"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Apa ibu kota negara Jepang?",
-			"options": [
-				"Osaka",
-				"Kyoto",
-				"Tokyo",
-				"Nagoya"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Siapa pencipta lukisan Mona Lisa?",
-			"options": [
-				"Vincent van Gogh",
-				"Leonardo da Vinci",
-				"Pablo Picasso",
-				"Michelangelo"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Gunung tertinggi di dunia adalah?",
-			"options": [
-				"Gunung Everest",
-				"Gunung Kilimanjaro",
-				"Gunung Semeru",
-				"Gunung Fuji"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Apa mata uang resmi negara Jepang?",
-			"options": [
-				"Won",
-				"Yuan",
-				"Yen",
-				"Baht"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Danau terluas di Indonesia adalah?",
-			"options": [
-				"Danau Toba",
-				"Danau Sentani",
-				"Danau Singkarak",
-				"Danau Ranau"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Proses tumbuhan membuat makanan dengan bantuan cahaya matahari disebut?",
-			"options": [
-				"Respirasi",
-				"Fotosintesis",
-				"Transpirasi",
-				"Fermentasi"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Sungai terpanjang di dunia adalah?",
-			"options": [
-				"Sungai Amazon",
-				"Sungai Nil",
-				"Sungai Yangtze",
-				"Sungai Mississippi"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Negara dengan wilayah terluas di dunia adalah?",
-			"options": [
-				"Kanada",
 				"Tiongkok",
-				"Rusia",
-				"Amerika Serikat"
+				"Jepang",
+				"Thailand",
+				"Korea Selatan"
 			],
-			"answer": 2
+			"answer": 1
 		},
 		{
-			"question": "Organ pernapasan utama pada manusia adalah?",
+			"question": "Organ tubuh manusia yang berfungsi menyaring racun dan menghasilkan empedu adalah?",
 			"options": [
-				"Jantung",
-				"Paru-paru",
+				"Ginjal",
+				"Lambung",
 				"Hati",
-				"Ginjal"
+				"Usus halus"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Sungai terpanjang di Pulau Sumatra adalah?",
+			"options": [
+				"Sungai Musi",
+				"Sungai Batanghari",
+				"Sungai Kampar",
+				"Sungai Asahan"
 			],
 			"answer": 1
 		},
 		{
-			"question": "Ilmuwan yang mengemukakan teori evolusi melalui seleksi alam adalah?",
+			"question": "Apa mata uang resmi yang digunakan oleh sebagian besar negara anggota Uni Eropa?",
 			"options": [
-				"Charles Darwin",
-				"Gregor Mendel",
-				"Louis Pasteur",
-				"Carl Linnaeus"
+				"Poundsterling",
+				"Franc",
+				"Euro",
+				"Krona"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Alat yang digunakan untuk mengukur tekanan udara adalah?",
+			"options": [
+				"Termometer",
+				"Barometer",
+				"Higrometer",
+				"Seismograf"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Siapa pencipta lagu kebangsaan 'Indonesia Raya'?",
+			"options": [
+				"Ismail Marzuki",
+				"W.R. Supratman",
+				"C. Simanjuntak",
+				"Ibu Sud"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Piramida Giza merupakan keajaiban dunia kuno yang terletak di negara?",
+			"options": [
+				"Irak",
+				"Yunani",
+				"Mesir",
+				"Turki"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Apa ibu kota Provinsi Kalimantan Timur?",
+			"options": [
+				"Balikpapan",
+				"Samarinda",
+				"Banjarmasin",
+				"Pontianak"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Zat hijau daun yang berperan dalam fotosintesis disebut?",
+			"options": [
+				"Klorofil",
+				"Hemoglobin",
+				"Melanin",
+				"Karoten"
 			],
 			"answer": 0
 		},
 		{
-			"question": "Apa ibu kota negara Prancis?",
+			"question": "Siapa presiden ketiga Republik Indonesia?",
 			"options": [
-				"Lyon",
-				"Marseille",
-				"Paris",
-				"Nice"
+				"Soeharto",
+				"B.J. Habibie",
+				"Abdurrahman Wahid",
+				"Megawati Soekarnoputri"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa nama gunung tertinggi di Indonesia?",
+			"options": [
+				"Gunung Kerinci",
+				"Gunung Rinjani",
+				"Puncak Jaya (Carstensz Pyramid)",
+				"Gunung Semeru"
 			],
 			"answer": 2
 		},
 		{
-			"question": "Apa ibu kota Provinsi Sumatera Utara?",
+			"question": "Negara yang pertama kali menjadi tuan rumah Piala Dunia FIFA pada tahun 1930 adalah?",
 			"options": [
-				"Medan",
-				"Palembang",
-				"Padang",
-				"Pekanbaru"
+				"Brasil",
+				"Italia",
+				"Uruguay",
+				"Argentina"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Ilmu yang mempelajari tentang cuaca dan iklim disebut?",
+			"options": [
+				"Geologi",
+				"Meteorologi",
+				"Oseanografi",
+				"Seismologi"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa ibu kota negara Italia?",
+			"options": [
+				"Milan",
+				"Venesia",
+				"Roma",
+				"Napoli"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Hewan endemik Indonesia yang hanya ditemukan di Pulau Komodo dan sekitarnya adalah?",
+			"options": [
+				"Anoa",
+				"Komodo",
+				"Cenderawasih",
+				"Orangutan"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Berapa jumlah sisi pada bangun ruang kubus?",
+			"options": [
+				"4",
+				"6",
+				"8",
+				"12"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Perang Diponegoro terjadi pada rentang tahun?",
+			"options": [
+				"1825–1830",
+				"1830–1835",
+				"1873–1904",
+				"1821–1837"
 			],
 			"answer": 0
 		},
 		{
-			"question": "Unsur kimia dengan lambang Fe adalah?",
+			"question": "Apa bahasa resmi yang digunakan di negara Mesir?",
 			"options": [
-				"Tembaga",
-				"Besi",
-				"Timah",
-				"Seng"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Siapa yang dikenal sebagai penemu telepon?",
-			"options": [
-				"Thomas Edison",
-				"Nikola Tesla",
-				"Alexander Graham Bell",
-				"Guglielmo Marconi"
+				"Persia",
+				"Turki",
+				"Arab",
+				"Ibrani"
 			],
 			"answer": 2
 		},
 		{
-			"question": "Candi Borobudur terletak di Provinsi?",
+			"question": "Alat musik tradisional sasando berasal dari provinsi?",
 			"options": [
-				"Jawa Timur",
-				"Jawa Tengah",
-				"DI Yogyakarta",
-				"Jawa Barat"
+				"Maluku",
+				"Nusa Tenggara Timur",
+				"Bali",
+				"Papua Barat"
 			],
 			"answer": 1
 		},
 		{
-			"question": "Samudra terluas di dunia adalah?",
+			"question": "Planet yang memiliki suhu permukaan paling panas di Tata Surya adalah?",
 			"options": [
-				"Samudra Atlantik",
-				"Samudra Hindia",
-				"Samudra Pasifik",
-				"Samudra Arktik"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Planet yang dikenal sebagai Planet Bercincin adalah?",
-			"options": [
-				"Mars",
-				"Saturnus",
+				"Merkurius",
 				"Venus",
-				"Merkurius"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Siapa presiden pertama Amerika Serikat?",
-			"options": [
-				"Abraham Lincoln",
-				"George Washington",
-				"Thomas Jefferson",
-				"John Adams"
+				"Mars",
+				"Jupiter"
 			],
 			"answer": 1
 		}
 	],
 	"sulit": [
 		{
-			"question": "Ilmuwan yang merumuskan hukum gravitasi adalah?",
+			"question": "Siapa yang menulis kitab 'Negarakertagama' pada masa Kerajaan Majapahit?",
 			"options": [
-				"Isaac Newton",
-				"Galileo Galilei",
-				"Albert Einstein",
-				"Nicolaus Copernicus"
+				"Mpu Tantular",
+				"Mpu Prapanca",
+				"Mpu Gandring",
+				"Mpu Sedah"
 			],
-			"answer": 0
+			"answer": 1
 		},
 		{
-			"question": "Organel sel yang dijuluki pembangkit tenaga sel adalah?",
+			"question": "Apa nama ibukota negara Kanada?",
 			"options": [
-				"Ribosom",
+				"Toronto",
+				"Vancouver",
+				"Ottawa",
+				"Montreal"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Organel sel tumbuhan yang berfungsi melakukan fotosintesis adalah?",
+			"options": [
 				"Mitokondria",
-				"Lisosom",
-				"Nukleus"
+				"Kloroplas",
+				"Aparatus Golgi",
+				"Ribosom"
 			],
 			"answer": 1
 		},
 		{
-			"question": "Unsur kimia dengan nomor atom 1 adalah?",
+			"question": "Perjanjian Linggarjati antara Indonesia dan Belanda ditandatangani pada tahun?",
 			"options": [
-				"Hidrogen",
-				"Helium",
-				"Karbon",
-				"Oksigen"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Peristiwa Sumpah Pemuda terjadi pada tahun?",
-			"options": [
-				"1908",
-				"1928",
 				"1945",
-				"1966"
+				"1946",
+				"1947",
+				"1948"
 			],
 			"answer": 1
 		},
 		{
-			"question": "Kerajaan Majapahit mencapai puncak kejayaan pada masa pemerintahan raja?",
+			"question": "Unsur kimia dengan lambang Ag adalah?",
 			"options": [
-				"Hayam Wuruk",
-				"Ken Arok",
-				"Sultan Agung",
-				"Raden Wijaya"
+				"Argon",
+				"Perak",
+				"Emas",
+				"Aluminium"
 			],
-			"answer": 0
+			"answer": 1
 		},
 		{
-			"question": "Apa rumus kimia dari asam sulfat?",
+			"question": "Apa nama samudra terkecil dan terdangkal di dunia?",
 			"options": [
-				"H2SO4",
-				"HNO3",
-				"HCl",
-				"CH4"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Bahasa pemrograman yang dikembangkan Dennis Ritchie di Bell Labs adalah?",
-			"options": [
-				"C",
-				"Java",
-				"Python",
-				"Fortran"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Planet mana yang memiliki jumlah bulan terbanyak di Tata Surya?",
-			"options": [
-				"Saturnus",
-				"Jupiter",
-				"Uranus",
-				"Neptunus"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Apa ibu kota negara Australia?",
-			"options": [
-				"Sydney",
-				"Melbourne",
-				"Canberra",
-				"Perth"
+				"Samudra Hindia",
+				"Samudra Atlantik",
+				"Samudra Arktik",
+				"Samudra Selatan"
 			],
 			"answer": 2
 		},
 		{
-			"question": "Apa judul lagu kebangsaan Indonesia?",
+			"question": "Siapakah pelukis asal Spanyol yang dikenal sebagai salah satu pendiri aliran Kubisme?",
 			"options": [
-				"Indonesia Raya",
-				"Garuda Pancasila",
-				"Tanah Airku",
-				"Bhinneka Tunggal Ika"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Berapa jumlah negara anggota ASEAN saat ini?",
-			"options": [
-				"9",
-				"10",
-				"11",
-				"12"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Peristiwa Rengasdengklok terjadi pada tahun?",
-			"options": [
-				"1942",
-				"1945",
-				"1948",
-				"1949"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Pendiri Kerajaan Singasari adalah?",
-			"options": [
-				"Ken Arok",
-				"Raden Wijaya",
-				"Kertanegara",
-				"Airlangga"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Unsur kimia dengan lambang Na adalah?",
-			"options": [
-				"Nitrogen",
-				"Natrium",
-				"Nikel",
-				"Neon"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Perubahan wujud gas menjadi cair disebut?",
-			"options": [
-				"Menguap",
-				"Mengembun",
-				"Menyublim",
-				"Membeku"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Teori heliosentris yang menyatakan Matahari sebagai pusat Tata Surya dikemukakan oleh?",
-			"options": [
-				"Ptolemy",
-				"Nicolaus Copernicus",
-				"Johannes Kepler",
-				"Galileo Galilei"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Kitab suci agama Hindu adalah?",
-			"options": [
-				"Tripitaka",
-				"Weda",
-				"Avesta",
-				"Alkitab"
-			],
-			"answer": 1
-		},
-		{
-			"question": "Pelukis terkenal asal Belanda yang menciptakan karya 'The Starry Night' adalah?",
-			"options": [
+				"Salvador Dali",
 				"Pablo Picasso",
-				"Vincent van Gogh",
 				"Claude Monet",
-				"Rembrandt"
+				"Edvard Munch"
 			],
 			"answer": 1
 		},
 		{
-			"question": "Organel sel yang menyimpan materi genetik sel adalah?",
+			"question": "Organisme yang tidak memiliki membran inti sel (prokariotik) adalah?",
 			"options": [
-				"Ribosom",
-				"Lisosom",
-				"Nukleus",
-				"Vakuola"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Senyawa dengan rumus kimia NaCl dikenal sebagai?",
-			"options": [
-				"Garam dapur",
-				"Gula pasir",
-				"Soda kue",
-				"Kapur sirih"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Apa ibu kota negara Turki?",
-			"options": [
-				"Istanbul",
-				"Izmir",
-				"Ankara",
-				"Bursa"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Pemimpin Revolusi Kuba yang menggulingkan Fulgencio Batista adalah?",
-			"options": [
-				"Che Guevara",
-				"Fidel Castro",
-				"Salvador Allende",
-				"Hugo Chavez"
+				"Jamur",
+				"Bakteri",
+				"Tumbuhan",
+				"Hewan"
 			],
 			"answer": 1
 		},
 		{
-			"question": "Tari Saman merupakan tarian tradisional yang berasal dari daerah?",
+			"question": "Konferensi Asia Afrika (KAA) pertama kali diselenggarakan di kota Bandung pada tahun?",
 			"options": [
-				"Aceh",
-				"Minangkabau",
-				"Bali",
-				"Papua"
+				"1950",
+				"1955",
+				"1961",
+				"1965"
 			],
-			"answer": 0
+			"answer": 1
 		},
 		{
-			"question": "Lapisan bumi yang paling luar disebut?",
+			"question": "Apa nama senyawa kimia dengan rumus CH4?",
 			"options": [
-				"Mantel",
-				"Inti luar",
-				"Kerak bumi",
-				"Inti dalam"
+				"Etana",
+				"Metana",
+				"Propana",
+				"Amonia"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Gurun pasir terluas di dunia (non-polar) adalah?",
+			"options": [
+				"Gurun Gobi",
+				"Gurun Kalahari",
+				"Gurun Sahara",
+				"Gurun Arab"
 			],
 			"answer": 2
+		},
+		{
+			"question": "Siapa ilmuwan yang pertama kali menemukan penisilin?",
+			"options": [
+				"Louis Pasteur",
+				"Alexander Fleming",
+				"Robert Koch",
+				"Edward Jenner"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa ibu kota negara Brasil?",
+			"options": [
+				"Rio de Janeiro",
+				"Sao Paulo",
+				"Brasilia",
+				"Salvador"
+			],
+			"answer": 2
+		},
+		{
+			"question": "Sel darah putih yang berperan dalam sistem kekebalan tubuh disebut?",
+			"options": [
+				"Eritrosit",
+				"Leukosit",
+				"Trombosit",
+				"Plasma"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa nama selat yang memisahkan Benua Asia dan Amerika Utara?",
+			"options": [
+				"Selat Gibraltar",
+				"Selat Bering",
+				"Selat Malaka",
+				"Selat Hormuz"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Ilmuwan yang menyusun tabel periodik unsur modern pertama kali adalah?",
+			"options": [
+				"John Dalton",
+				"Dmitri Mendeleev",
+				"Niels Bohr",
+				"Antoine Lavoisier"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Kerajaan Hindu tertua di Indonesia adalah?",
+			"options": [
+				"Tarumanegara",
+				"Kutai",
+				"Sriwijaya",
+				"Mataram Kuno"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa nama mata uang resmi negara Swiss?",
+			"options": [
+				"Euro",
+				"Franc Swiss",
+				"Mark",
+				"Krone"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Bagian mata yang berfungsi mengatur jumlah cahaya yang masuk adalah?",
+			"options": [
+				"Retina",
+				"Iris",
+				"Kornea",
+				"Lensa"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Siapa penulis buku 'Wealth of Nations' yang dijuluki Bapak Ilmu Ekonomi Modern?",
+			"options": [
+				"Karl Marx",
+				"Adam Smith",
+				"John Maynard Keynes",
+				"David Ricardo"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa ibu kota negara Selandia Baru?",
+			"options": [
+				"Auckland",
+				"Wellington",
+				"Christchurch",
+				"Queenstown"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Perubahan wujud padat langsung menjadi gas disebut?",
+			"options": [
+				"Deposisi",
+				"Menyublim",
+				"Menguap",
+				"Mencair"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Di manakah lokasi markas besar Perserikatan Bangsa-Bangsa (PBB)?",
+			"options": [
+				"Jenewa",
+				"New York",
+				"Paris",
+				"Wina"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa nama galaksi tempat Tata Surya kita berada?",
+			"options": [
+				"Andromeda",
+				"Bima Sakti",
+				"Triangulum",
+				"Sombrero"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Hormon yang dihasilkan pankreas untuk menurunkan kadar gula darah adalah?",
+			"options": [
+				"Adrenalin",
+				"Insulin",
+				"Glukagon",
+				"Tiroksin"
+			],
+			"answer": 1
 		}
 	],
 	"sangat_sulit": [
 		{
-			"question": "Algoritma pengurutan berikut yang memiliki kompleksitas rata-rata O(n log n) adalah?",
+			"question": "Struktur data yang bekerja dengan prinsip LIFO (Last In, First Out) adalah?",
 			"options": [
-				"Bubble sort",
-				"Merge sort",
-				"Selection sort",
-				"Insertion sort"
+				"Queue",
+				"Stack",
+				"Linked List",
+				"Hash Table"
 			],
 			"answer": 1
 		},
 		{
-			"question": "Ilmuwan yang mengemukakan teori relativitas adalah?",
+			"question": "Apa nama ibu kota negara Burkina Faso?",
 			"options": [
-				"Albert Einstein",
-				"Isaac Newton",
-				"Max Planck",
-				"Niels Bohr"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Protokol lapisan transport yang andal dan berorientasi koneksi adalah?",
-			"options": [
-				"UDP",
-				"TCP",
-				"ICMP",
-				"ARP"
+				"Bamako",
+				"Ouagadougou",
+				"Niamey",
+				"Lome"
 			],
 			"answer": 1
 		},
 		{
-			"question": "Nilai konstanta Planck kira-kira adalah?",
+			"question": "Hukum fisika yang menyatakan bahwa entropi sistem terisolasi tidak pernah berkurang adalah?",
 			"options": [
-				"6,626 x 10^-34 J.s",
-				"3,14",
-				"9,8 m/s²",
-				"1,6 x 10^-19 C"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Bilangan heksadesimal 0xFF sama dengan bilangan desimal?",
-			"options": [
-				"255",
-				"127",
-				"256",
-				"128"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Apa ibu kota negara Kazakhstan?",
-			"options": [
-				"Astana",
-				"Almaty",
-				"Bishkek",
-				"Tashkent"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Siapa ilmuwan yang menemukan unsur polonium dan radium?",
-			"options": [
-				"Marie Curie",
-				"Rosalind Franklin",
-				"Lise Meitner",
-				"Ada Lovelace"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Bahasa pemrograman yang diciptakan Guido van Rossum adalah?",
-			"options": [
-				"Python",
-				"Rust",
-				"JavaScript",
-				"C#"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Lapisan atmosfer tempat terjadinya sebagian besar fenomena cuaca adalah?",
-			"options": [
-				"Troposfer",
-				"Stratosfer",
-				"Mesosfer",
-				"Termosfer"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Gunung tertinggi di Pulau Jawa adalah?",
-			"options": [
-				"Gunung Slamet",
-				"Gunung Semeru",
-				"Gunung Merapi",
-				"Gunung Lawu"
+				"Hukum Termodinamika Pertama",
+				"Hukum Termodinamika Kedua",
+				"Hukum Termodinamika Ketiga",
+				"Hukum Stefan-Boltzmann"
 			],
 			"answer": 1
 		},
 		{
-			"question": "Satuan SI untuk frekuensi adalah?",
+			"question": "Bilangan biner 101101 dalam sistem desimal bernilai?",
 			"options": [
-				"Hertz",
-				"Watt",
-				"Volt",
-				"Joule"
+				"43",
+				"45",
+				"47",
+				"49"
 			],
-			"answer": 0
+			"answer": 1
 		},
 		{
-			"question": "Ilmuwan yang menemukan hukum induksi elektromagnetik adalah?",
+			"question": "Siapakah ilmuwan yang pertama kali memformulasikan persamaan gelombang mekanika kuantum?",
 			"options": [
-				"Michael Faraday",
-				"James Clerk Maxwell",
-				"Alessandro Volta",
-				"Andre-Marie Ampere"
+				"Werner Heisenberg",
+				"Erwin Schrodinger",
+				"Paul Dirac",
+				"Wolfgang Pauli"
 			],
-			"answer": 0
+			"answer": 1
 		},
 		{
-			"question": "Partikel subatom yang bermuatan negatif adalah?",
+			"question": "Apa nama protokol jaringan yang digunakan untuk menerjemahkan nama domain menjadi alamat IP?",
+			"options": [
+				"DHCP",
+				"DNS",
+				"FTP",
+				"SNMP"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Perang Seratus Tahun (1337–1453) melibatkan dua kerajaan utama di Eropa, yaitu?",
+			"options": [
+				"Spanyol dan Portugal",
+				"Inggris dan Prancis",
+				"Jerman dan Austria",
+				"Rusia dan Swedia"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Unsur kimia dengan lambang W (Wolfram) adalah?",
+			"options": [
+				"Vanadium",
+				"Tungsten",
+				"Bismut",
+				"Molibdenum"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa nama titik terdalam di lautan Bumi yang terletak di Samudra Pasifik?",
+			"options": [
+				"Palung Jawa",
+				"Challenger Deep (Palung Mariana)",
+				"Palung Puerto Riko",
+				"Palung Tonga"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Dalam basis data relasional, normalisasi bentuk ketiga (3NF) bertujuan utama untuk menghilangkan?",
+			"options": [
+				"Dependensi parsial",
+				"Dependensi transitif",
+				"Kunci primer",
+				"Indeks unik"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa nama perjanjian tahun 1648 yang mengakhiri Perang Tiga Puluh Tahun di Eropa?",
+			"options": [
+				"Perjanjian Utrecht",
+				"Perjanjian Westphalia",
+				"Perjanjian Ghent",
+				"Perjanjian Vienna"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Kompleksitas waktu pencarian rata-rata pada Hash Table yang baik adalah?",
+			"options": [
+				"O(n)",
+				"O(1)",
+				"O(log n)",
+				"O(n log n)"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa nama konstanta fisika yang menunjukkan jumlah partikel dalam satu mol zat?",
+			"options": [
+				"Konstanta Boltzmann",
+				"Bilangan Avogadro",
+				"Konstanta Rydberg",
+				"Bilangan Euler"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Siapa matematikawan yang membuktikan Teorema Terakhir Fermat pada tahun 1994?",
+			"options": [
+				"Grigori Perelman",
+				"Andrew Wiles",
+				"Terence Tao",
+				"Kurt Godel"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa nama ibu kota negara Suriname?",
+			"options": [
+				"Georgetown",
+				"Paramaribo",
+				"Cayenne",
+				"Port of Spain"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Dalam anatomi manusia, tulang terkecil yang terletak di telinga tengah adalah?",
+			"options": [
+				"Maleus",
+				"Stapes",
+				"Inkus",
+				"Koklea"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Siapakah pencipta bahasa pemrograman Ruby?",
+			"options": [
+				"Larry Wall",
+				"Yukihiro Matsumoto",
+				"Bjarne Stroustrup",
+				"Brendan Eich"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Apa nama dinasti terakhir yang memerintah di Tiongkok sebelum berdirinya republik pada 1912?",
+			"options": [
+				"Dinasti Ming",
+				"Dinasti Qing",
+				"Dinasti Yuan",
+				"Dinasti Tang"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Dalam mekanika fluida, bilangan tak berdimensi yang digunakan untuk memprediksi aliran laminar atau turbulen adalah?",
+			"options": [
+				"Bilangan Mach",
+				"Bilangan Reynolds",
+				"Bilangan Froude",
+				"Bilangan Prandtl"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Satuan SI untuk fluks magnetik adalah?",
+			"options": [
+				"Tesla",
+				"Weber",
+				"Henry",
+				"Farad"
+			],
+			"answer": 1
+		},
+		{
+			"question": "Partikel subatom yang tidak memiliki muatan listrik dan memiliki massa hampir nol adalah?",
 			"options": [
 				"Proton",
-				"Neutron",
-				"Elektron",
+				"Neutrino",
+				"Muon",
 				"Positron"
 			],
-			"answer": 2
+			"answer": 1
 		},
 		{
-			"question": "Apa ibu kota negara Mongolia?",
+			"question": "Siapakah penulis karya sastra klasik 'The Divine Comedy'?",
 			"options": [
-				"Ulaanbaatar",
-				"Astana",
-				"Bishkek",
-				"Tashkent"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Perjanjian yang secara resmi mengakhiri Perang Dunia I adalah?",
-			"options": [
-				"Perjanjian Versailles",
-				"Perjanjian Potsdam",
-				"Perjanjian Yalta",
-				"Perjanjian Trianon"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Filsuf Yunani yang menjadi guru Alexander Agung adalah?",
-			"options": [
-				"Plato",
-				"Socrates",
-				"Aristoteles",
-				"Pythagoras"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Teori yang menyatakan alam semesta berasal dari ledakan besar disebut?",
-			"options": [
-				"Teori Relativitas",
-				"Teori Big Bang",
-				"Teori Nebula",
-				"Teori Geosentris"
+				"Giovanni Boccaccio",
+				"Dante Alighieri",
+				"Virgil",
+				"Homer"
 			],
 			"answer": 1
 		},
 		{
-			"question": "Enzim di air liur yang membantu memecah amilum menjadi maltosa adalah?",
+			"question": "Algoritma yang umum digunakan untuk mencari jalur terpendek pada graf berbobot non-negatif adalah?",
 			"options": [
-				"Pepsin",
-				"Amilase",
-				"Lipase",
-				"Tripsin"
+				"Algoritma Kruskal",
+				"Algoritma Dijkstra",
+				"Algoritma Prim",
+				"Depth-First Search"
 			],
 			"answer": 1
 		},
 		{
-			"question": "Penemu mesin uap yang meningkatkan efisiensinya secara signifikan adalah?",
+			"question": "Apa nama kerajaan kuno yang berpusat di kota Persepolis dan didirikan oleh Koresh Agung?",
 			"options": [
-				"James Watt",
-				"Thomas Newcomen",
-				"Robert Boyle",
-				"Michael Faraday"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Satuan SI untuk muatan listrik adalah?",
-			"options": [
-				"Volt",
-				"Ampere",
-				"Coulomb",
-				"Ohm"
-			],
-			"answer": 2
-		},
-		{
-			"question": "Kerajaan Islam pertama di Nusantara yang umumnya diyakini adalah?",
-			"options": [
-				"Samudra Pasai",
-				"Demak",
-				"Aceh",
-				"Mataram Islam"
-			],
-			"answer": 0
-		},
-		{
-			"question": "Lapisan atmosfer yang mengandung lapisan ozon paling banyak adalah?",
-			"options": [
-				"Troposfer",
-				"Stratosfer",
-				"Mesosfer",
-				"Eksosfer"
+				"Kekaisaran Babilonia",
+				"Kekaisaran Akhemeniyah (Persia)",
+				"Kekaisaran Asyur",
+				"Kekaisaran Seleukia"
 			],
 			"answer": 1
 		},
 		{
-			"question": "Ilmuwan yang merumuskan hukum kekekalan massa adalah?",
+			"question": "Fenomena optik ketika cahaya merambat melalui celah sempit dan menyebar disebut?",
 			"options": [
-				"Antoine Lavoisier",
-				"John Dalton",
-				"Dmitri Mendeleev",
-				"Robert Boyle"
+				"Refraksi",
+				"Difraksi",
+				"Polarisasi",
+				"Refleksi"
 			],
-			"answer": 0
+			"answer": 1
 		}
 	]
 }

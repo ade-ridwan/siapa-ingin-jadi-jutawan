@@ -19,6 +19,8 @@
 [ext_resource type="PackedScene" path="res://scenes/ui/LifelinePopup.tscn" id="18_lifeline"]
 [ext_resource type="PackedScene" uid="uid://cgd2o4sopid2i" path="res://scenes/ui/FullscreenButton.tscn" id="19_fullscreen"]
 [ext_resource type="Texture2D" uid="uid://brdrv0by31dja" path="res://assets/sprites/ui/assets_time.webp" id="20_time"]
+[ext_resource type="AudioStream" uid="uid://dfga2tsnob32p" path="res://assets/sounds/phone_2.mp3" id="21_phone"]
+[ext_resource type="AudioStream" uid="uid://dv5yp4crkhhe4" path="res://assets/sounds/play_start.mp3" id="22_playstart"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_desk"]
 atlas = ExtResource("16_sheet")
@@ -44,8 +46,8 @@ stream = ExtResource("3_p73vr")
 parameters/looping = true
 
 [node name="BgMainMenu" type="Sprite2D" parent="." unique_id=1468605766]
-position = Vector2(296, 96)
-scale = Vector2(1.5417899, 1.2500398)
+position = Vector2(272, 128)
+scale = Vector2(1.3440899, 1.0897502)
 texture = ExtResource("3_vtnxl")
 
 [node name="Player" type="Node2D" parent="." unique_id=1138453886]
@@ -187,6 +189,14 @@ stream = ExtResource("10_rtryj")
 
 [node name="Jackpot" type="AudioStreamPlayer2D" parent="." unique_id=1779569958]
 stream = ExtResource("11_vs82q")
+attenuation = 0.0
+
+[node name="PhoneSound" type="AudioStreamPlayer2D" parent="." unique_id=1710788557]
+stream = ExtResource("21_phone")
+attenuation = 0.0
+
+[node name="PlayStart" type="AudioStreamPlayer2D" parent="." unique_id=347582636]
+stream = ExtResource("22_playstart")
 attenuation = 0.0
 
 [node name="Transition" type="CanvasLayer" parent="." unique_id=553303632]

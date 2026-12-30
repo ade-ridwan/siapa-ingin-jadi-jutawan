@@ -35,6 +35,7 @@ var _bg_tween: Tween
 var _pulse_tween: Tween
 var _logo_tween: Tween
 var _hint_tween: Tween
+var _intro_tween: Tween
 
 # Called when the node enters the scene tree when the scene starts.
 func _ready() -> void:
@@ -78,12 +79,32 @@ func _apply_layout() -> void:
 	fullscreen_button.position = Vector2(view.x - 48.0, 12.0)
 
 func _on_viewport_resized() -> void:
-	_apply_layout()
-	if not _intro_done or _starting:
+	if not _intro_done:
+		_finish_intro_immediately()
+		return
+	if _starting:
+		_apply_layout()
 		return
 	for t in [_bg_tween, _pulse_tween, _logo_tween, _hint_tween]:
 		if t and t.is_valid():
 			t.kill()
+	_apply_layout()
+	_start_idle_animation()
+
+func _finish_intro_immediately() -> void:
+	if _intro_tween and _intro_tween.is_valid():
+		_intro_tween.kill()
+	_intro_tween = null
+	fade.color.a = 0.0
+	logo.modulate.a = 1.0
+	logo.scale = _logo_base_scale
+	tagline.modulate.a = 1.0
+	play_button.modulate.a = 1.0
+	play_button.scale = _play_base_scale
+	hint_label.modulate.a = 0.95
+	play_button.disabled = false
+	_apply_layout()
+	_intro_done = true
 	_start_idle_animation()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -99,18 +120,25 @@ func _play_intro() -> void:
 	play_button.modulate.a = 0.0
 	play_button.position = _play_base_pos + Vector2(0, 20)
 	hint_label.modulate.a = 0.0
+	play_button.disabled = true
 
-	var tw := create_tween().set_parallel(true)
-	tw.tween_property(fade, "color:a", 0.0, 0.85).set_ease(Tween.EASE_OUT)
-	tw.tween_property(logo, "modulate:a", 1.0, 0.5).set_delay(0.2)
-	tw.tween_property(logo, "scale", _logo_base_scale, 0.6).set_delay(0.2).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
-	tw.tween_property(tagline, "modulate:a", 1.0, 0.35).set_delay(0.5)
-	tw.tween_property(tagline, "position", _tagline_base_pos, 0.4).set_delay(0.5).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
-	tw.tween_property(play_button, "modulate:a", 1.0, 0.4).set_delay(0.6)
-	tw.tween_property(play_button, "position", _play_base_pos, 0.45).set_delay(0.6).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
-	tw.tween_property(hint_label, "modulate:a", 0.95, 0.35).set_delay(0.9)
-	await tw.finished
+	_intro_tween = create_tween().set_parallel(true)
+	_intro_tween.tween_property(fade, "color:a", 0.0, 0.85).set_ease(Tween.EASE_OUT)
+	_intro_tween.tween_property(logo, "modulate:a", 1.0, 0.5).set_delay(0.2)
+	_intro_tween.tween_property(logo, "scale", _logo_base_scale, 0.6).set_delay(0.2).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	_intro_tween.tween_property(tagline, "modulate:a", 1.0, 0.35).set_delay(0.5)
+	_intro_tween.tween_property(tagline, "position", _tagline_base_pos, 0.4).set_delay(0.5).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	_intro_tween.tween_property(play_button, "modulate:a", 1.0, 0.4).set_delay(0.6)
+	_intro_tween.tween_property(play_button, "position", _play_base_pos, 0.45).set_delay(0.6).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	_intro_tween.tween_property(hint_label, "modulate:a", 0.95, 0.35).set_delay(0.9)
+	get_tree().create_timer(1.3).timeout.connect(_on_intro_delay_finished)
+
+func _on_intro_delay_finished() -> void:
+	if _intro_done:
+		return
 	_intro_done = true
+	play_button.disabled = false
+	_apply_layout()
 	_start_idle_animation()
 
 func _start_idle_animation() -> void:
