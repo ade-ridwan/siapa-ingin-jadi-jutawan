@@ -22,6 +22,7 @@ const HostController = preload("res://scripts/host_controller.gd")
 @onready var continue_prompt: Control = $UI/ContinuePrompt
 @onready var lifeline_popup: Control = $UI/LifelinePopup
 @onready var play_again_button: Button = $UI/ButtonPlayAgain
+@onready var fullscreen_button: Control = $UI/FullscreenButton
 @onready var btn_audience: Button = $UI/ButtonVote
 @onready var btn_fifty: Button = $UI/ButtonFifty
 @onready var btn_phone: Button = $UI/ButtonCall
@@ -42,6 +43,7 @@ const PLAY_AREA_RIGHT := 454.0
 const PLAY_AREA_CENTER_X := PLAY_AREA_RIGHT * 0.5
 const HOST_CAMERA_SCREEN_Y := 104.0
 const CAMERA_DURATION := 0.45
+const DESIGN_SIZE := Vector2(640, 360)
 const LETTERS := ["A", "B", "C", "D"]
 
 var quiz := QuizData.new()
@@ -58,6 +60,12 @@ var _label_base_pos: Vector2
 var _host_base_pos: Vector2
 var _contestant_base_pos: Vector2
 var _bg_base_scale: Vector2
+var _design_label_pos: Vector2
+var _design_timer_pos: Vector2
+var _design_fullscreen_pos: Vector2
+var _design_board_pos: Vector2
+var _design_play_again_pos: Vector2
+var _design_lifeline_positions: Array[Vector2] = []
 var _question_tween: Tween
 var _shake_tween: Tween
 var _ambient_tween: Tween
@@ -67,6 +75,12 @@ var _play_again_tween: Tween
 func _ready() -> void:
 	quiz.load_from()
 	_label_base_pos = question_label.position
+	_design_label_pos = question_label.position
+	_design_timer_pos = countdown.position
+	_design_fullscreen_pos = fullscreen_button.position
+	_design_board_pos = prize_board.position
+	_design_play_again_pos = play_again_button.position
+	_design_lifeline_positions = [btn_audience.position, btn_fifty.position, btn_phone.position]
 	_host_base_pos = host_sprite.position
 	_contestant_base_pos = contestant.position
 	_bg_base_scale = background.scale
@@ -86,8 +100,39 @@ func _ready() -> void:
 	btn_phone.pressed.connect(_use_phone)
 	play_again_button.pressed.connect(_on_play_again_pressed)
 	play_again_button.visible = false
+	get_viewport().size_changed.connect(_on_viewport_size_changed)
+	_apply_layout()
 
 	await _play_intro()
+
+func _on_viewport_size_changed() -> void:
+	_apply_layout()
+
+func _apply_layout() -> void:
+	var view := get_viewport().get_visible_rect().size
+	var off := (view - DESIGN_SIZE) * 0.5
+
+	_label_base_pos = _design_label_pos + off
+	question_label.position = _label_base_pos
+	countdown.position = _design_timer_pos + off
+	fullscreen_button.position = _design_fullscreen_pos + off
+	prize_board.position = _design_board_pos + Vector2(off.x * 2.0, off.y)
+	play_again_button.position = _design_play_again_pos + off
+	var lifelines := [btn_audience, btn_fifty, btn_phone]
+	for i in lifelines.size():
+		lifelines[i].position = _design_lifeline_positions[i] + off
+	if answer_options != null:
+		answer_options.set_layout_offset(off)
+
+	var tex_size := background.texture.get_size()
+	if tex_size.x > 0.0 and tex_size.y > 0.0:
+		var cover := maxf(view.x / tex_size.x, view.y / tex_size.y) * 1.03
+		_bg_base_scale = Vector2(cover, cover)
+	background.position = Vector2(320, 180)
+	background.scale = _bg_base_scale
+	if _ambient_tween and _ambient_tween.is_valid():
+		_ambient_tween.kill()
+		_start_ambient()
 
 # ---------- Intro & ambient ----------
 

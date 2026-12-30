@@ -4,6 +4,7 @@ signal decision(keep_going: bool)
 const QuizDataScript = preload("res://scripts/quiz_data.gd")
 
 @onready var panel: Panel = $Panel
+@onready var dim: ColorRect = $Dim
 @onready var title_label: Label = $Panel/TitleLabel
 @onready var message_label: Label = $Panel/MessageLabel
 @onready var sub_label: Label = $Panel/SubLabel
@@ -11,11 +12,24 @@ const QuizDataScript = preload("res://scripts/quiz_data.gd")
 @onready var btn_stop: Button = $Panel/BtnStop
 
 var _busy: bool = false
+var _panel_base_pos: Vector2
 
 func _ready() -> void:
 	visible = false
+	_panel_base_pos = panel.position
 	btn_continue.pressed.connect(_choose.bind(true))
 	btn_stop.pressed.connect(_choose.bind(false))
+	get_viewport().size_changed.connect(_layout_ui)
+	_layout_ui()
+
+func _layout_ui() -> void:
+	var view := get_viewport().get_visible_rect().size
+	position = Vector2.ZERO
+	size = view
+	dim.position = Vector2.ZERO
+	dim.size = view
+	var off := (view - Vector2(640, 360)) * 0.5
+	panel.position = _panel_base_pos + off
 
 func ask(current_prize: int, safe_prize: int, just_checkpoint: bool, next_number: int, total: int) -> bool:
 	_busy = false

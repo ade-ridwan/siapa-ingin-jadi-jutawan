@@ -8,9 +8,16 @@ extends Node2D
 @onready var play_button: TextureButton = $UI/ButtonPlay
 @onready var tagline: Label = $UI/Tagline
 @onready var hint_label: Label = $UI/HintLabel
+@onready var fullscreen_button: Control = $UI/FullscreenButton
 @onready var fade: ColorRect = $Transition/Fade
+@onready var dim: ColorRect = $Dim
+@onready var glow_logo: TextureRect = $GlowLogo
+@onready var glow_button: TextureRect = $GlowButton
+
+const DESIGN_SIZE := Vector2(640, 360)
 
 var _starting: bool = false
+var _intro_done: bool = false
 var _logo_base_scale: Vector2
 var _logo_base_pos: Vector2
 var _bg_base_scale: Vector2
@@ -18,6 +25,12 @@ var _play_base_scale: Vector2
 var _play_base_pos: Vector2
 var _tagline_base_pos: Vector2
 var _hint_base_pos: Vector2
+var _design_logo_pos: Vector2
+var _design_play_pos: Vector2
+var _design_tagline_pos: Vector2
+var _design_hint_pos: Vector2
+var _design_glow_logo_pos: Vector2
+var _design_glow_button_pos: Vector2
 var _bg_tween: Tween
 var _pulse_tween: Tween
 var _logo_tween: Tween
@@ -26,17 +39,52 @@ var _hint_tween: Tween
 # Called when the node enters the scene tree when the scene starts.
 func _ready() -> void:
 	_logo_base_scale = logo.scale
-	_logo_base_pos = logo.position
-	_bg_base_scale = background.scale
 	_play_base_scale = play_button.scale
-	_play_base_pos = play_button.position
-	_tagline_base_pos = tagline.position
-	_hint_base_pos = hint_label.position
+	_design_logo_pos = logo.position
+	_design_play_pos = play_button.position
+	_design_tagline_pos = tagline.position
+	_design_hint_pos = hint_label.position
+	_design_glow_logo_pos = glow_logo.position
+	_design_glow_button_pos = glow_button.position
 	play_button.pivot_offset = play_button.size / 2.0
 	play_button.mouse_entered.connect(_on_play_mouse_entered)
 	play_button.mouse_exited.connect(_on_play_mouse_exited)
+	get_viewport().size_changed.connect(_on_viewport_resized)
+	_apply_layout()
 	btnSprite.play("default")
 	_play_intro()
+
+func _apply_layout() -> void:
+	var view := get_viewport().get_visible_rect().size
+	var off := (view - DESIGN_SIZE) * 0.5
+	var tex_size := background.texture.get_size()
+	if tex_size.x > 0.0 and tex_size.y > 0.0:
+		var cover := maxf(view.x / tex_size.x, view.y / tex_size.y) * 1.02
+		_bg_base_scale = Vector2(cover, cover)
+	background.position = view * 0.5
+	background.scale = _bg_base_scale
+	dim.position = Vector2.ZERO
+	dim.size = view
+	glow_logo.position = _design_glow_logo_pos + off
+	glow_button.position = _design_glow_button_pos + off
+	_logo_base_pos = _design_logo_pos + off
+	logo.position = _logo_base_pos
+	_tagline_base_pos = _design_tagline_pos + off
+	tagline.position = _tagline_base_pos
+	_play_base_pos = _design_play_pos + off
+	play_button.position = _play_base_pos
+	_hint_base_pos = _design_hint_pos + off
+	hint_label.position = _hint_base_pos
+	fullscreen_button.position = Vector2(view.x - 48.0, 12.0)
+
+func _on_viewport_resized() -> void:
+	_apply_layout()
+	if not _intro_done or _starting:
+		return
+	for t in [_bg_tween, _pulse_tween, _logo_tween, _hint_tween]:
+		if t and t.is_valid():
+			t.kill()
+	_start_idle_animation()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -62,6 +110,7 @@ func _play_intro() -> void:
 	tw.tween_property(play_button, "position", _play_base_pos, 0.45).set_delay(0.6).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 	tw.tween_property(hint_label, "modulate:a", 0.95, 0.35).set_delay(0.9)
 	await tw.finished
+	_intro_done = true
 	_start_idle_animation()
 
 func _start_idle_animation() -> void:

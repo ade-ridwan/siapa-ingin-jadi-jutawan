@@ -2,6 +2,7 @@ extends Control
 signal closed
 
 @onready var panel: Panel = $Panel
+@onready var dim: ColorRect = $Dim
 @onready var title_label: Label = $Panel/TitleLabel
 @onready var sub_label: Label = $Panel/SubLabel
 @onready var bars: VBoxContainer = $Panel/BarsContainer
@@ -12,11 +13,24 @@ signal closed
 var _busy: bool = false
 var _closing: bool = false
 var _bar_rows: Array[Dictionary] = []
+var _panel_base_pos: Vector2
 
 func _ready() -> void:
 	visible = false
+	_panel_base_pos = panel.position
 	close_btn.pressed.connect(_on_close_pressed)
 	_build_bars()
+	get_viewport().size_changed.connect(_layout_ui)
+	_layout_ui()
+
+func _layout_ui() -> void:
+	var view := get_viewport().get_visible_rect().size
+	position = Vector2.ZERO
+	size = view
+	dim.position = Vector2.ZERO
+	dim.size = view
+	var off := (view - Vector2(640, 360)) * 0.5
+	panel.position = _panel_base_pos + off
 
 func _bar_style(color: Color) -> StyleBoxFlat:
 	var style := StyleBoxFlat.new()

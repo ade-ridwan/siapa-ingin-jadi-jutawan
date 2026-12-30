@@ -16,6 +16,7 @@ const LETTERS := ["A", "B", "C", "D"]
 var buttons: Array[Button] = []
 var _base_positions: Array[Vector2] = []
 var _default_styles: Array[Dictionary] = []
+var _layout_offset: Vector2 = Vector2.ZERO
 var _tween_owner: Node
 var _choice_tween: Tween
 var _pulse_tween: Tween
@@ -37,7 +38,12 @@ func _on_pressed(index: int) -> void:
 	chosen.emit(index)
 
 func base_position(index: int) -> Vector2:
-	return _base_positions[index]
+	return _base_positions[index] + _layout_offset
+
+func set_layout_offset(offset: Vector2) -> void:
+	_layout_offset = offset
+	for i in buttons.size():
+		buttons[i].position = base_position(i)
 
 func reset_styles() -> void:
 	for i in buttons.size():
@@ -60,7 +66,7 @@ func prepare_question(options: Array) -> void:
 		btn.disabled = false
 		btn.visible = true
 		btn.modulate = Color(1, 1, 1, 0)
-		btn.position = _base_positions[i] + Vector2(0, 18)
+		btn.position = base_position(i) + Vector2(0, 18)
 		btn.scale = Vector2.ONE
 		_fit_text(btn)
 
@@ -68,7 +74,7 @@ func add_reveal_tweens(tween: Tween) -> void:
 	for i in buttons.size():
 		var delay := 0.25 + i * 0.07
 		tween.tween_property(buttons[i], "modulate:a", 1.0, 0.2).set_delay(delay)
-		tween.tween_property(buttons[i], "position", _base_positions[i], 0.32).set_delay(delay).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+		tween.tween_property(buttons[i], "position", base_position(i), 0.32).set_delay(delay).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 
 func focus_choice(index: int) -> void:
 	kill_tweens()
@@ -112,7 +118,7 @@ func hide_animated() -> void:
 		btn.disabled = true
 		var tw := _tween_owner.create_tween().set_parallel(true)
 		tw.tween_property(btn, "modulate:a", 0.0, 0.25).set_delay(i * 0.04)
-		tw.tween_property(btn, "position", _base_positions[i] + Vector2(0, 14), 0.25).set_delay(i * 0.04).set_ease(Tween.EASE_IN)
+		tw.tween_property(btn, "position", base_position(i) + Vector2(0, 14), 0.25).set_delay(i * 0.04).set_ease(Tween.EASE_IN)
 		tw.chain().tween_callback(_hide_button.bind(btn))
 
 func kill_tweens() -> void:
