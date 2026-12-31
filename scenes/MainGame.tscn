@@ -57,14 +57,14 @@ position = Vector2(136, 139.00002)
 scale = Vector2(0.365, 0.365)
 
 [node name="Host" parent="." unique_id=241992070 instance=ExtResource("12_host")]
-position = Vector2(356.71808, 113.80475)
-scale = Vector2(0.24640962, 0.23475523)
+position = Vector2(356.718, 117.215)
+scale = Vector2(0.261, 0.247)
 animation = &"talk"
 frame_progress = 0.8817562
 flip_h = true
 
 [node name="HostDesk" type="Sprite2D" parent="." unique_id=1292441130]
-position = Vector2(359.46246, 151.54999)
+position = Vector2(359.462, 156.575)
 scale = Vector2(0.66878253, 0.55948275)
 texture = SubResource("AtlasTexture_desk")
 
