@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c88w356bc2i8b"
-path="res://.godot/imported/Gemini_Generated_Image_c618122d15e42e0d.webp-a77c0bf466570a956f76a3a4e721ce05.ctex"
+uid="uid://c1o5nuhuubdnk"
+path="res://.godot/imported/host_sheet.webp-70b83b2b35b4b2e6c2b5545e9b260581.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Gemini_Generated_Image_c618122d15e42e0d.webp"
-dest_files=["res://.godot/imported/Gemini_Generated_Image_c618122d15e42e0d.webp-a77c0bf466570a956f76a3a4e721ce05.ctex"]
+source_file="res://assets/sprites/host_sheet.webp"
+dest_files=["res://.godot/imported/host_sheet.webp-70b83b2b35b4b2e6c2b5545e9b260581.ctex"]
 
 [params]
 

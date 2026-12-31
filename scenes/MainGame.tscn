@@ -14,7 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://bd5japy0dotqi" path="res://scenes/ui/CountdownTimer.tscn" id="13_timer"]
 [ext_resource type="PackedScene" uid="uid://diand5hidkpb1" path="res://scenes/ui/PrizeBoard.tscn" id="14_board"]
 [ext_resource type="PackedScene" path="res://scenes/ui/ContinuePrompt.tscn" id="15_prompt"]
-[ext_resource type="Texture2D" uid="uid://c88w356bc2i8b" path="res://assets/sprites/Gemini_Generated_Image_c618122d15e42e0d.webp" id="16_sheet"]
+[ext_resource type="Texture2D" uid="uid://cjywd2olpb60r" path="res://assets/sprites/ui/host_desk.webp" id="16_sheet"]
 [ext_resource type="Texture2D" uid="uid://bu6tdy2bgdgh2" path="res://assets/sprites/ui/btn-vote.webp" id="17_vote"]
 [ext_resource type="PackedScene" path="res://scenes/ui/LifelinePopup.tscn" id="18_lifeline"]
 [ext_resource type="PackedScene" uid="uid://cgd2o4sopid2i" path="res://scenes/ui/FullscreenButton.tscn" id="19_fullscreen"]
@@ -24,7 +24,7 @@
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_desk"]
 atlas = ExtResource("16_sheet")
-region = Rect2(578, 1683, 279, 176)
+region = Rect2(0, 0, 193, 116)
 
 [sub_resource type="FontVariation" id="FontVariation_otbwi"]
 baseline_offset = 0.095
@@ -57,15 +57,15 @@ position = Vector2(136, 139.00002)
 scale = Vector2(0.365, 0.365)
 
 [node name="Host" parent="." unique_id=241992070 instance=ExtResource("12_host")]
-position = Vector2(332.825, 105.572)
-scale = Vector2(0.29694435, 0.2572049)
+position = Vector2(356.71808, 113.80475)
+scale = Vector2(0.24640962, 0.23475523)
 animation = &"talk"
 frame_progress = 0.8817562
 flip_h = true
 
 [node name="HostDesk" type="Sprite2D" parent="." unique_id=1292441130]
-position = Vector2(330, 151)
-scale = Vector2(0.38, 0.38)
+position = Vector2(359.46246, 151.54999)
+scale = Vector2(0.66878253, 0.55948275)
 texture = SubResource("AtlasTexture_desk")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1350626830]
